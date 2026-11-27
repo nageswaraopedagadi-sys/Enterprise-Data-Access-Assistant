@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>ERP Assistant</title>
+  <link rel="stylesheet" href="/static/style.css?v={{ css_v }}">
+</head>
+<body>
+  <div class="app-shell">
+    <div class="sidebar">
+      <div class="sidebar-top">
+        <div class="brand">ERP Assistant</div>
+        <a class="nav-item nav-home" href="/">&larr; Home</a>
+        <div class="nav-divider"></div>
+        <div class="nav-module-group">
+          <div class="nav-item" data-module="sr" onclick="selectModuleNav('sr')">Sourcing Request</div>
+          <div class="nav-module-tags" data-module="sr" id="module-tags-sr" style="display:none;"></div>
+        </div>
+        <div class="nav-module-group">
+          <div class="nav-item" data-module="sp" onclick="selectModuleNav('sp')">Sourcing Project</div>
+          <div class="nav-module-tags" data-module="sp" id="module-tags-sp" style="display:none;"></div>
+        </div>
+        <div class="nav-module-group">
+          <div class="nav-item" data-module="cw" onclick="selectModuleNav('cw')">Contract</div>
+          <div class="nav-module-tags" data-module="cw" id="module-tags-cw" style="display:none;"></div>
+        </div>
+        <div class="nav-module-group">
+          <div class="nav-item" data-module="req" onclick="selectModuleNav('req')">Requisitions</div>
+          <div class="nav-module-tags" data-module="req" id="module-tags-req" style="display:none;"></div>
+        </div>
+        <div class="nav-module-group">
+          <div class="nav-item" data-module="po" onclick="selectModuleNav('po')">Purchase Orders</div>
+          <div class="nav-module-tags" data-module="po" id="module-tags-po" style="display:none;"></div>
+        </div>
+      </div>
+      <div class="sidebar-scroll">
+        <div class="nav-divider"></div>
+        <div class="nav-section-label">Recents</div>
+        <div id="sidebar-recents"></div>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="nav-divider"></div>
+        <div class="nav-item" onclick="openGeneralNotes()">My Notes</div>
+        <div class="nav-item" onclick="openLogs()">Logs</div>
+        {% if auth_mode and auth_mode != "off" %}
+        <div class="nav-divider"></div>
+        <div class="nav-item" style="cursor:default;opacity:0.75;">Signed in as {{ identity_name }}</div>
+        <div class="nav-item" onclick="logOut()">Log out</div>
+        {% endif %}
+      </div>
+    </div>
+    <div class="chat-col">
+      <div class="chat-header">
+        <span>Conversation</span>
+        <label class="speak-toggle" title="Read answers aloud when you ask by voice"><input type="checkbox" id="speak-toggle" checked> Speak answers</label>
+        <button class="clear-chat-btn" onclick="clearChat()">Clear Chat</button>
+      </div>
+      <div class="chat-log" id="chat-log"></div>
+      <div id="quick-actions-bar" class="quick-actions-bar"></div>
+      <div id="voice-status" class="voice-status" style="display:none"></div>
+      <div class="chat-input-row">
+        <input id="chat-input" placeholder="Ask a follow-up question..." />
+        <button id="mic-btn" class="mic-btn" type="button" title="Click and speak. It stops when you pause." aria-label="Ask by voice"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0"></path><line x1="12" y1="18" x2="12" y2="22"></line></svg></button>
+        <button onclick="sendMessage()">Send</button>
+      </div>
+    </div>
+    <div class="canvas">
+      <div class="canvas-header"><div class="canvas-title" id="canvas-title">No document open</div><div class="canvas-export" id="canvas-export"></div></div>
+      <div class="canvas-body" id="canvas-body"><div class="empty-canvas">Look up a document to see its details here.</div></div>
+    </div>
+  </div>
+  <div id="logs-overlay" class="logs-overlay" style="display:none;">
+    <div class="logs-panel">
+      <div class="logs-header">
+        <span>Logs</span>
+        <button onclick="closeLogs()">Close</button>
+      </div>
+      <pre id="logs-content" class="logs-content"></pre>
+    </div>
+  </div>
+  <div id="general-notes-overlay" class="logs-overlay" style="display:none;">
+    <div class="logs-panel notes-overlay-panel">
+      <div class="logs-header">
+        <span>My Notes</span>
+        <button onclick="closeGeneralNotes()">Close</button>
+      </div>
+      <div id="general-notes-content" class="notes-list"></div>
+      <div class="note-add-row">
+        <textarea id="general-note-input" placeholder="Write a note..." rows="2"></textarea>
+        <button onclick="submitGeneralNote()">Add Note</button>
+      </div>
+    </div>
+  </div>
+  <script src="/static/app.js?v={{ js_v }}"></script>
+  <script src="/static/voice.js?v={{ voice_v }}"></script>
+</body>
+</html>

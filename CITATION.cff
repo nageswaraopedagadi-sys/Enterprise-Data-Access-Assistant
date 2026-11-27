@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Enterprise Data Access Assistant"
+type: software
+authors:
+  - family-names: Pedagadi
+    given-names: Nageswara Rao
+    email: nageswararao.pedagadi@ieee.org
+license: MIT
+repository-code: "https://github.com/nageswaraopedagadi-sys/Enterprise-Data-Access-Assistant"
+abstract: "Reference implementation of a layered pattern for conversational access to asynchronous, rate-limited enterprise APIs: decoupled background-job execution and deterministic query understanding."
+keywords: [conversational interfaces, enterprise systems, asynchronous APIs, rate limiting, natural language understanding]
+# Add after publication: doi (Zenodo) and a preferred-citation block for the conference paper.

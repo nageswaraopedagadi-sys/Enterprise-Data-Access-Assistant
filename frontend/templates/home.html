@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>ERP Assistant</title>
+  <link rel="stylesheet" href="/static/style.css?v={{ css_v }}">
+</head>
+<body>
+  <div class="hero-page">
+    <div class="topbar">
+      <div class="brand">ERP Assistant</div>
+      <div class="top-actions">Connected</div>
+    </div>
+    <div class="hero">
+      <div class="greeting" id="greeting-text" data-name="{{ display_name }}"></div>
+      <div class="subgreeting">What can I help you find today?</div>
+      <div class="ask-box">
+        <input class="ask-input" id="home-ask" placeholder="Ask about a contract, sourcing project, requisition, or sourcing request..." />
+        <div class="ask-row">
+          <div class="ask-pill">&#9679; Any module</div>
+          <button class="send-btn" onclick="goToChat(document.getElementById('home-ask').value)">Ask &rarr;</button>
+        </div>
+      </div>
+      <div class="module-row">
+        <div class="module-chip" onclick="goToModule('sr')">Sourcing Request</div>
+        <div class="module-chip" onclick="goToModule('sp')">Sourcing Project</div>
+        <div class="module-chip" onclick="goToModule('cw')">Contract</div>
+        <div class="module-chip" onclick="goToModule('req')">Requisitions</div>
+        <div class="module-chip" onclick="goToModule('po')">Purchase Orders</div>
+      </div>
+      <div class="cards-row">
+        <div class="card">
+          <div class="card-title">Search a different way</div>
+          <div class="card-sub">By person, date, or scope &mdash; not just by number</div>
+          <div class="card-item" onclick="goToChat('My requisitions')"><span class="name">My requisitions</span><span class="meta">Personal</span></div>
+          <div class="card-item" onclick="goToChat('My orders')"><span class="name">My orders</span><span class="meta">Personal</span></div>
+          <div class="card-item" onclick="goToExample('CWs created by ')"><span class="name">Search by creator</span><span class="meta">CW &middot; SP</span></div>
+          <div class="card-item" onclick="goToExample('Sourcing requests in ')"><span class="name">Sourcing requests by year</span><span class="meta">SR</span></div>
+        </div>
+        <div class="card">
+          <div class="card-title">Recent</div>
+          <div class="card-sub">Your past conversations</div>
+          <div id="recent-list"><div class="card-item"><span class="name" style="color:rgba(255,255,255,0.4)">Nothing yet</span></div></div>
+        </div>
+        <div class="card">
+          <div class="card-title">Guided help</div>
+          <div class="card-sub">Common how-to questions</div>
+          <div class="card-item"><span class="name">Submitting a contract</span><span class="meta">Guide</span></div>
+          <div class="card-item"><span class="name">Understanding approvals</span><span class="meta">Guide</span></div>
+          <div class="card-item"><span class="name">Requesting an exception</span><span class="meta">Guide</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    // Computed client-side (the visitor's own local time) rather than
+    // server-side -- the server's clock isn't necessarily the visitor's
+    // timezone, especially once this is deployed somewhere other than a
+    // laptop running next to the person using it.
+    (function () {
+      const el = document.getElementById('greeting-text');
+      const hour = new Date().getHours();
+      let greeting = 'Good evening';
+      if (hour < 12) greeting = 'Good morning';
+      else if (hour < 17) greeting = 'Good afternoon';
+      const name = el.dataset.name;
+      el.textContent = name ? `${greeting}, ${name}` : greeting;
+    })();
+
+    function goToChat(prefill) {
+      const url = prefill ? `/chat?q=${encodeURIComponent(prefill)}` : '/chat';
+      window.location.href = url;
+    }
+    function goToModule(moduleKey) {
+      window.location.href = `/chat?module=${moduleKey}`;
+    }
+    function goToExample(example) {
+      window.location.href = `/chat?example=${encodeURIComponent(example)}`;
+    }
+    document.getElementById('home-ask').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') goToChat(e.target.value);
+    });
+
+    async function loadRecent() {
+      const resp = await fetch('/api/conversations');
+      const data = await resp.json();
+      const list = document.getElementById('recent-list');
+      if (!data.conversations || !data.conversations.length) {
+        list.innerHTML = '<div class="card-item"><span class="name" style="color:rgba(255,255,255,0.4)">Nothing yet</span></div>';
+        return;
+      }
+      list.innerHTML = '';
+      data.conversations.forEach((conv) => {
+        const row = document.createElement('div');
+        row.className = 'card-item';
+        row.innerHTML = `<span class="name"></span>`;
+        row.querySelector('.name').textContent = conv.title || 'New conversation';
+        row.onclick = () => { window.location.href = `/chat?conversation_id=${encodeURIComponent(conv.id)}`; };
+        list.appendChild(row);
+      });
+    }
+    loadRecent();
+  </script>
+</body>
+</html>

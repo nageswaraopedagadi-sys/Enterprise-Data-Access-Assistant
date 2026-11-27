@@ -1,0 +1,138 @@
+{
+ "N": 984,
+ "fields": 41,
+ "by_kind": {
+  "all": {
+   "matcher": [
+    47.6,
+    39.6,
+    55.0
+   ],
+   "matcher_amb": 3.6,
+   "matcher_none": 48.9,
+   "matcher_wrong": 0.0,
+   "baseline": [
+    88.9,
+    86.4,
+    91.3
+   ],
+   "baseline_amb": 0.0,
+   "baseline_none": 9.5,
+   "baseline_wrong": 1.6,
+   "n": 984
+  },
+  "clean": {
+   "matcher": [
+    63.0,
+    50.8,
+    73.2
+   ],
+   "matcher_amb": 6.1,
+   "matcher_none": 30.9,
+   "matcher_wrong": 0.0,
+   "baseline": [
+    98.8,
+    97.2,
+    100.0
+   ],
+   "baseline_amb": 0.0,
+   "baseline_none": 0.0,
+   "baseline_wrong": 1.2,
+   "n": 246
+  },
+  "typo": {
+   "matcher": [
+    64.2,
+    53.7,
+    73.2
+   ],
+   "matcher_amb": 2.0,
+   "matcher_none": 33.7,
+   "matcher_wrong": 0.0,
+   "baseline": [
+    59.3,
+    51.2,
+    67.9
+   ],
+   "baseline_amb": 0.0,
+   "baseline_none": 37.8,
+   "baseline_wrong": 2.8,
+   "n": 246
+  },
+  "upper": {
+   "matcher": [
+    63.0,
+    52.8,
+    73.2
+   ],
+   "matcher_amb": 6.1,
+   "matcher_none": 30.9,
+   "matcher_wrong": 0.0,
+   "baseline": [
+    98.8,
+    97.2,
+    100.0
+   ],
+   "baseline_amb": 0.0,
+   "baseline_none": 0.0,
+   "baseline_wrong": 1.2,
+   "n": 246
+  },
+  "noise": {
+   "matcher": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "matcher_amb": 0.0,
+   "matcher_none": 100.0,
+   "matcher_wrong": 0.0,
+   "baseline": [
+    98.8,
+    97.2,
+    100.0
+   ],
+   "baseline_amb": 0.0,
+   "baseline_none": 0.0,
+   "baseline_wrong": 1.2,
+   "n": 246
+  }
+ },
+ "matcher_zero_fields": [
+  "Allow Ad hoc Spend",
+  "Business Unit (Departments)",
+  "Commodity Code",
+  "Country Delivered To",
+  "Date First Published",
+  "Payment Mechanism Reference",
+  "Vendor contact details"
+ ],
+ "n_zero": 7,
+ "baseline_zero": 0,
+ "paired91_diff_ci": [
+  -18.7,
+  2.2
+ ],
+ "m91_ci": [
+  70.9,
+  87.1
+ ],
+ "b91_ci": [
+  79.6,
+  93.1
+ ],
+ "hybrid": {
+  "confident_correct": 61,
+  "confident_wrong": 2,
+  "escalated": 28,
+  "ceiling": 97.8,
+  "by_p": {
+   "0.5": 82.4,
+   "0.7": 88.6,
+   "0.8": 91.6,
+   "0.9": 94.7,
+   "1.0": 97.8
+  }
+ },
+ "esc_matcher_right": 12
+}

@@ -1,0 +1,4 @@
+{
+  "_comment": "Maps display names to backend user IDs. Example entry only.",
+  "Jane Doe": "1000001"
+}

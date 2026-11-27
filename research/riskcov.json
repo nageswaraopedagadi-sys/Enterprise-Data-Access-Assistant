@@ -1,0 +1,118 @@
+{
+ "91": {
+  "n": 91,
+  "matcher": {
+   "coverage": 69.2,
+   "wrong_of_answered": 2,
+   "answered": 63
+  },
+  "fuzzy": [
+   {
+    "thr": 0.6,
+    "coverage": 82.4,
+    "wrong": 2,
+    "answered": 75
+   },
+   {
+    "thr": 0.7,
+    "coverage": 76.9,
+    "wrong": 0,
+    "answered": 70
+   },
+   {
+    "thr": 0.75,
+    "coverage": 68.1,
+    "wrong": 0,
+    "answered": 62
+   },
+   {
+    "thr": 0.8,
+    "coverage": 64.8,
+    "wrong": 0,
+    "answered": 59
+   },
+   {
+    "thr": 0.85,
+    "coverage": 61.5,
+    "wrong": 0,
+    "answered": 56
+   },
+   {
+    "thr": 0.9,
+    "coverage": 60.4,
+    "wrong": 0,
+    "answered": 55
+   },
+   {
+    "thr": 0.95,
+    "coverage": 60.4,
+    "wrong": 0,
+    "answered": 55
+   },
+   {
+    "thr": 1.0,
+    "coverage": 60.4,
+    "wrong": 0,
+    "answered": 55
+   }
+  ]
+ },
+ "984": {
+  "n": 984,
+  "matcher": {
+   "coverage": 47.6,
+   "wrong_of_answered": 0,
+   "answered": 468
+  },
+  "fuzzy": [
+   {
+    "thr": 0.6,
+    "coverage": 90.5,
+    "wrong": 16,
+    "answered": 891
+   },
+   {
+    "thr": 0.7,
+    "coverage": 83.6,
+    "wrong": 11,
+    "answered": 823
+   },
+   {
+    "thr": 0.75,
+    "coverage": 82.3,
+    "wrong": 11,
+    "answered": 810
+   },
+   {
+    "thr": 0.8,
+    "coverage": 81.1,
+    "wrong": 11,
+    "answered": 798
+   },
+   {
+    "thr": 0.85,
+    "coverage": 80.4,
+    "wrong": 11,
+    "answered": 791
+   },
+   {
+    "thr": 0.9,
+    "coverage": 80.3,
+    "wrong": 11,
+    "answered": 790
+   },
+   {
+    "thr": 0.95,
+    "coverage": 77.6,
+    "wrong": 11,
+    "answered": 764
+   },
+   {
+    "thr": 1.0,
+    "coverage": 76.3,
+    "wrong": 11,
+    "answered": 751
+   }
+  ]
+ }
+}

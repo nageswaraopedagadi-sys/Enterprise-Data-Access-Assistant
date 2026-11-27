@@ -1,0 +1,366 @@
+[
+[
+"what's the contract status",
+"Contract Status"
+],
+[
+"who is the owner",
+"Owner"
+],
+[
+"what's the contract amount",
+"Contract Amount"
+],
+[
+"show me the effective date",
+"Effective Date"
+],
+[
+"when does it expire",
+"Expiration Date"
+],
+[
+"what's the expiration date",
+"Expiration Date"
+],
+[
+"what's the GL account",
+"GL Account"
+],
+[
+"what's the cost center",
+"Cost Center"
+],
+[
+"what's the spend type",
+"Spend Type"
+],
+[
+"who is the finance approver",
+"Finance Approver"
+],
+[
+"what's the agreement type",
+"Agreement Type"
+],
+[
+"what's the agreement date",
+"Agreement Date"
+],
+[
+"what's the mode of payment",
+"Mode of Payment"
+],
+[
+"what's the material group",
+"Material Group"
+],
+[
+"what's the hierarchical type",
+"Hierarchical Type"
+],
+[
+"what's the contract group",
+"Contract Group"
+],
+[
+"who is the vendor contracting party",
+"Vendor Contracting Party"
+],
+[
+"what's the vendor contact details",
+"Vendor contact details"
+],
+[
+"what's the process status",
+"Process Status"
+],
+[
+"what's the related id",
+"Related ID"
+],
+[
+"when was it last published",
+"Last Published"
+],
+[
+"what's the base language",
+"Base Language"
+],
+[
+"what's the commodity code",
+"Commodity Code"
+],
+[
+"which department",
+"Business Unit (Departments)"
+],
+[
+"what's the access control",
+"Access Control"
+],
+[
+"is ad hoc spend allowed",
+"Allow Ad hoc Spend"
+],
+[
+"what's the description",
+"Description"
+],
+[
+"is this a prepaid engagement",
+"Is this a Prepaid Engagement?"
+],
+[
+"what's the price protection",
+"Price Protections"
+],
+[
+"what's the contract classification",
+"Contract Classification"
+],
+[
+"what's the budget confirmation",
+"Budget Confirmation"
+],
+[
+"who is the contract stakeholder",
+"Contract Stakeholder"
+],
+[
+"what's the payment mechanism reference",
+"Payment Mechanism Reference"
+],
+[
+"what's the contract term type",
+"Contract Term Type"
+],
+[
+"what's the notice period",
+"Notice Period(in days)"
+],
+[
+"what's the email notification setting",
+"Email Notification"
+],
+[
+"what's the version",
+"Version"
+],
+[
+"what's the combined spend",
+"Combined Spend"
+],
+[
+"what's the contract id",
+"Contract ID"
+],
+[
+"is this a test project",
+"Test Project"
+],
+[
+"what's the contarct amount",
+"Contract Amount"
+],
+[
+"what's the experation date",
+"Expiration Date"
+],
+[
+"whats the efective date",
+"Effective Date"
+],
+[
+"what's the comodity code",
+"Commodity Code"
+],
+[
+"what's the vendor contrcting party",
+"Vendor Contracting Party"
+],
+[
+"what's the finace approver",
+"Finance Approver"
+],
+[
+"what's the hirearchical type",
+"Hierarchical Type"
+],
+[
+"what's the stakholder",
+"Contract Stakeholder"
+],
+[
+"what's the paymant mechanism reference",
+"Payment Mechanism Reference"
+],
+[
+"what's the classifcation",
+"Contract Classification"
+],
+[
+"CW48213 status",
+"__AMBIGUOUS__"
+],
+[
+"CW102933 owner",
+"Owner"
+],
+[
+"CW778214 expiration date",
+"Expiration Date"
+],
+[
+"what's the status",
+"__AMBIGUOUS__"
+],
+[
+"what's the date",
+"__AMBIGUOUS__"
+],
+[
+"what's the type",
+"__AMBIGUOUS__"
+],
+[
+"what's the party",
+"Vendor Contracting Party"
+],
+[
+"what's the weather today",
+null
+],
+[
+"tell me a joke",
+null
+],
+[
+"what's the shipping address",
+null
+],
+[
+"what's the invoice number",
+null
+],
+[
+"tell me the contract's status",
+"Contract Status"
+],
+[
+"owner of this contract?",
+"Owner"
+],
+[
+"how much is the contract amount",
+"Contract Amount"
+],
+[
+"when is the effective date",
+"Effective Date"
+],
+[
+"what is the expiration date of the contract",
+"Expiration Date"
+],
+[
+"show gl account",
+"GL Account"
+],
+[
+"which cost center is used",
+"Cost Center"
+],
+[
+"give me the spend type",
+"Spend Type"
+],
+[
+"who approves finance",
+"Finance Approver"
+],
+[
+"agreement type please",
+"Agreement Type"
+],
+[
+"date of the agreement",
+"Agreement Date"
+],
+[
+"how is it paid, mode of payment",
+"Mode of Payment"
+],
+[
+"material group?",
+"Material Group"
+],
+[
+"what is the contract group",
+"Contract Group"
+],
+[
+"vendor contact",
+"Vendor contact details"
+],
+[
+"what is the base language",
+"Base Language"
+],
+[
+"is it prepaid engagement",
+"Is this a Prepaid Engagement?"
+],
+[
+"notice period",
+"Notice Period(in days)"
+],
+[
+"email notification",
+"Email Notification"
+],
+[
+"what version is it",
+"Version"
+],
+[
+"combined spend",
+"Combined Spend"
+],
+[
+"what's the contract clasification",
+"Contract Classification"
+],
+[
+"what's the expiraton date",
+"Expiration Date"
+],
+[
+"whats the vender contact",
+"Vendor contact details"
+],
+[
+"what's the budjet confirmation",
+"Budget Confirmation"
+],
+[
+"what is the term",
+"Contract Term Type"
+],
+[
+"what's the group",
+"__AMBIGUOUS__"
+],
+[
+"who is the CEO",
+null
+],
+[
+"what is the delivery date",
+null
+],
+[
+"what's the tax rate",
+null
+]
+]

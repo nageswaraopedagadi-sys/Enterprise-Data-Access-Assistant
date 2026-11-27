@@ -1,0 +1,4922 @@
+[
+[
+"clean",
+"what is the contract id",
+"Contract ID"
+],
+[
+"typo",
+"what is the contrcat id",
+"Contract ID"
+],
+[
+"upper",
+"WHAT IS THE CONTRACT ID",
+"Contract ID"
+],
+[
+"noise",
+"um what is the contract id thanks",
+"Contract ID"
+],
+[
+"clean",
+"show me the contract id",
+"Contract ID"
+],
+[
+"typo",
+"show me the contrct id",
+"Contract ID"
+],
+[
+"upper",
+"SHOW ME THE CONTRACT ID",
+"Contract ID"
+],
+[
+"noise",
+"um show me the contract id thanks",
+"Contract ID"
+],
+[
+"clean",
+"contract id",
+"Contract ID"
+],
+[
+"typo",
+"cotract id",
+"Contract ID"
+],
+[
+"upper",
+"CONTRACT ID",
+"Contract ID"
+],
+[
+"noise",
+"um contract id thanks",
+"Contract ID"
+],
+[
+"clean",
+"can you tell me the contract id of this contract",
+"Contract ID"
+],
+[
+"typo",
+"can you tell me the contrat id of this contract",
+"Contract ID"
+],
+[
+"upper",
+"CAN YOU TELL ME THE CONTRACT ID OF THIS CONTRACT",
+"Contract ID"
+],
+[
+"noise",
+"um can you tell me the contract id of this contract thanks",
+"Contract ID"
+],
+[
+"clean",
+"I need the contract id please",
+"Contract ID"
+],
+[
+"typo",
+"I need the cnotract id please",
+"Contract ID"
+],
+[
+"upper",
+"I NEED THE CONTRACT ID PLEASE",
+"Contract ID"
+],
+[
+"noise",
+"um I need the contract id please thanks",
+"Contract ID"
+],
+[
+"clean",
+"give me contract id for this record",
+"Contract ID"
+],
+[
+"typo",
+"give me cobtract id for this record",
+"Contract ID"
+],
+[
+"upper",
+"GIVE ME CONTRACT ID FOR THIS RECORD",
+"Contract ID"
+],
+[
+"noise",
+"um give me contract id for this record thanks",
+"Contract ID"
+],
+[
+"clean",
+"what is the contract status",
+"Contract Status"
+],
+[
+"typo",
+"what is the contract stats",
+"Contract Status"
+],
+[
+"upper",
+"WHAT IS THE CONTRACT STATUS",
+"Contract Status"
+],
+[
+"noise",
+"um what is the contract status thanks",
+"Contract Status"
+],
+[
+"clean",
+"show me the contract status",
+"Contract Status"
+],
+[
+"typo",
+"show me the contrsct status",
+"Contract Status"
+],
+[
+"upper",
+"SHOW ME THE CONTRACT STATUS",
+"Contract Status"
+],
+[
+"noise",
+"um show me the contract status thanks",
+"Contract Status"
+],
+[
+"clean",
+"contract status",
+"Contract Status"
+],
+[
+"typo",
+"ckntract status",
+"Contract Status"
+],
+[
+"upper",
+"CONTRACT STATUS",
+"Contract Status"
+],
+[
+"noise",
+"um contract status thanks",
+"Contract Status"
+],
+[
+"clean",
+"can you tell me the contract status of this contract",
+"Contract Status"
+],
+[
+"typo",
+"can you tell me the contarct status of this contract",
+"Contract Status"
+],
+[
+"upper",
+"CAN YOU TELL ME THE CONTRACT STATUS OF THIS CONTRACT",
+"Contract Status"
+],
+[
+"noise",
+"um can you tell me the contract status of this contract thanks",
+"Contract Status"
+],
+[
+"clean",
+"I need the contract status please",
+"Contract Status"
+],
+[
+"typo",
+"I need the contract sttus please",
+"Contract Status"
+],
+[
+"upper",
+"I NEED THE CONTRACT STATUS PLEASE",
+"Contract Status"
+],
+[
+"noise",
+"um I need the contract status please thanks",
+"Contract Status"
+],
+[
+"clean",
+"give me contract status for this record",
+"Contract Status"
+],
+[
+"typo",
+"give me contratc status for this record",
+"Contract Status"
+],
+[
+"upper",
+"GIVE ME CONTRACT STATUS FOR THIS RECORD",
+"Contract Status"
+],
+[
+"noise",
+"um give me contract status for this record thanks",
+"Contract Status"
+],
+[
+"clean",
+"what is the version",
+"Version"
+],
+[
+"typo",
+"what is the vrsion",
+"Version"
+],
+[
+"upper",
+"WHAT IS THE VERSION",
+"Version"
+],
+[
+"noise",
+"um what is the version thanks",
+"Version"
+],
+[
+"clean",
+"show me the version",
+"Version"
+],
+[
+"typo",
+"show me the verson",
+"Version"
+],
+[
+"upper",
+"SHOW ME THE VERSION",
+"Version"
+],
+[
+"noise",
+"um show me the version thanks",
+"Version"
+],
+[
+"clean",
+"version",
+"Version"
+],
+[
+"typo",
+"verson",
+"Version"
+],
+[
+"upper",
+"VERSION",
+"Version"
+],
+[
+"noise",
+"um version thanks",
+"Version"
+],
+[
+"clean",
+"can you tell me the version of this contract",
+"Version"
+],
+[
+"typo",
+"can you tell me the verison of this contract",
+"Version"
+],
+[
+"upper",
+"CAN YOU TELL ME THE VERSION OF THIS CONTRACT",
+"Version"
+],
+[
+"noise",
+"um can you tell me the version of this contract thanks",
+"Version"
+],
+[
+"clean",
+"I need the version please",
+"Version"
+],
+[
+"typo",
+"I need the versino please",
+"Version"
+],
+[
+"upper",
+"I NEED THE VERSION PLEASE",
+"Version"
+],
+[
+"noise",
+"um I need the version please thanks",
+"Version"
+],
+[
+"clean",
+"give me version for this record",
+"Version"
+],
+[
+"typo",
+"give me vrsion for this record",
+"Version"
+],
+[
+"upper",
+"GIVE ME VERSION FOR THIS RECORD",
+"Version"
+],
+[
+"noise",
+"um give me version for this record thanks",
+"Version"
+],
+[
+"clean",
+"what is the owner",
+"Owner"
+],
+[
+"typo",
+"what is the owjer",
+"Owner"
+],
+[
+"upper",
+"WHAT IS THE OWNER",
+"Owner"
+],
+[
+"noise",
+"um what is the owner thanks",
+"Owner"
+],
+[
+"clean",
+"show me the owner",
+"Owner"
+],
+[
+"typo",
+"show me the oqner",
+"Owner"
+],
+[
+"upper",
+"SHOW ME THE OWNER",
+"Owner"
+],
+[
+"noise",
+"um show me the owner thanks",
+"Owner"
+],
+[
+"clean",
+"owner",
+"Owner"
+],
+[
+"typo",
+"oener",
+"Owner"
+],
+[
+"upper",
+"OWNER",
+"Owner"
+],
+[
+"noise",
+"um owner thanks",
+"Owner"
+],
+[
+"clean",
+"can you tell me the owner of this contract",
+"Owner"
+],
+[
+"typo",
+"can you tell me the ownre of this contract",
+"Owner"
+],
+[
+"upper",
+"CAN YOU TELL ME THE OWNER OF THIS CONTRACT",
+"Owner"
+],
+[
+"noise",
+"um can you tell me the owner of this contract thanks",
+"Owner"
+],
+[
+"clean",
+"I need the owner please",
+"Owner"
+],
+[
+"typo",
+"I need the oner please",
+"Owner"
+],
+[
+"upper",
+"I NEED THE OWNER PLEASE",
+"Owner"
+],
+[
+"noise",
+"um I need the owner please thanks",
+"Owner"
+],
+[
+"clean",
+"give me owner for this record",
+"Owner"
+],
+[
+"typo",
+"give me ownre for this record",
+"Owner"
+],
+[
+"upper",
+"GIVE ME OWNER FOR THIS RECORD",
+"Owner"
+],
+[
+"noise",
+"um give me owner for this record thanks",
+"Owner"
+],
+[
+"clean",
+"what is the test project",
+"Test Project"
+],
+[
+"typo",
+"what is the test porject",
+"Test Project"
+],
+[
+"upper",
+"WHAT IS THE TEST PROJECT",
+"Test Project"
+],
+[
+"noise",
+"um what is the test project thanks",
+"Test Project"
+],
+[
+"clean",
+"show me the test project",
+"Test Project"
+],
+[
+"typo",
+"show me the test porject",
+"Test Project"
+],
+[
+"upper",
+"SHOW ME THE TEST PROJECT",
+"Test Project"
+],
+[
+"noise",
+"um show me the test project thanks",
+"Test Project"
+],
+[
+"clean",
+"test project",
+"Test Project"
+],
+[
+"typo",
+"test priject",
+"Test Project"
+],
+[
+"upper",
+"TEST PROJECT",
+"Test Project"
+],
+[
+"noise",
+"um test project thanks",
+"Test Project"
+],
+[
+"clean",
+"can you tell me the test project of this contract",
+"Test Project"
+],
+[
+"typo",
+"can you tell me the test porject of this contract",
+"Test Project"
+],
+[
+"upper",
+"CAN YOU TELL ME THE TEST PROJECT OF THIS CONTRACT",
+"Test Project"
+],
+[
+"noise",
+"um can you tell me the test project of this contract thanks",
+"Test Project"
+],
+[
+"clean",
+"I need the test project please",
+"Test Project"
+],
+[
+"typo",
+"I need the test prject please",
+"Test Project"
+],
+[
+"upper",
+"I NEED THE TEST PROJECT PLEASE",
+"Test Project"
+],
+[
+"noise",
+"um I need the test project please thanks",
+"Test Project"
+],
+[
+"clean",
+"give me test project for this record",
+"Test Project"
+],
+[
+"typo",
+"give me test projct for this record",
+"Test Project"
+],
+[
+"upper",
+"GIVE ME TEST PROJECT FOR THIS RECORD",
+"Test Project"
+],
+[
+"noise",
+"um give me test project for this record thanks",
+"Test Project"
+],
+[
+"clean",
+"what is the combined spend",
+"Combined Spend"
+],
+[
+"typo",
+"what is the combinrd spend",
+"Combined Spend"
+],
+[
+"upper",
+"WHAT IS THE COMBINED SPEND",
+"Combined Spend"
+],
+[
+"noise",
+"um what is the combined spend thanks",
+"Combined Spend"
+],
+[
+"clean",
+"show me the combined spend",
+"Combined Spend"
+],
+[
+"typo",
+"show me the combined sepnd",
+"Combined Spend"
+],
+[
+"upper",
+"SHOW ME THE COMBINED SPEND",
+"Combined Spend"
+],
+[
+"noise",
+"um show me the combined spend thanks",
+"Combined Spend"
+],
+[
+"clean",
+"combined spend",
+"Combined Spend"
+],
+[
+"typo",
+"combined slend",
+"Combined Spend"
+],
+[
+"upper",
+"COMBINED SPEND",
+"Combined Spend"
+],
+[
+"noise",
+"um combined spend thanks",
+"Combined Spend"
+],
+[
+"clean",
+"can you tell me the combined spend of this contract",
+"Combined Spend"
+],
+[
+"typo",
+"can you tell me the combined soend of this contract",
+"Combined Spend"
+],
+[
+"upper",
+"CAN YOU TELL ME THE COMBINED SPEND OF THIS CONTRACT",
+"Combined Spend"
+],
+[
+"noise",
+"um can you tell me the combined spend of this contract thanks",
+"Combined Spend"
+],
+[
+"clean",
+"I need the combined spend please",
+"Combined Spend"
+],
+[
+"typo",
+"I need the combined sped please",
+"Combined Spend"
+],
+[
+"upper",
+"I NEED THE COMBINED SPEND PLEASE",
+"Combined Spend"
+],
+[
+"noise",
+"um I need the combined spend please thanks",
+"Combined Spend"
+],
+[
+"clean",
+"give me combined spend for this record",
+"Combined Spend"
+],
+[
+"typo",
+"give me ckmbined spend for this record",
+"Combined Spend"
+],
+[
+"upper",
+"GIVE ME COMBINED SPEND FOR THIS RECORD",
+"Combined Spend"
+],
+[
+"noise",
+"um give me combined spend for this record thanks",
+"Combined Spend"
+],
+[
+"clean",
+"what is the commodity code",
+"Commodity Code"
+],
+[
+"typo",
+"what is the comkodity code",
+"Commodity Code"
+],
+[
+"upper",
+"WHAT IS THE COMMODITY CODE",
+"Commodity Code"
+],
+[
+"noise",
+"um what is the commodity code thanks",
+"Commodity Code"
+],
+[
+"clean",
+"show me the commodity code",
+"Commodity Code"
+],
+[
+"typo",
+"show me the commodiyt code",
+"Commodity Code"
+],
+[
+"upper",
+"SHOW ME THE COMMODITY CODE",
+"Commodity Code"
+],
+[
+"noise",
+"um show me the commodity code thanks",
+"Commodity Code"
+],
+[
+"clean",
+"commodity code",
+"Commodity Code"
+],
+[
+"typo",
+"cimmodity code",
+"Commodity Code"
+],
+[
+"upper",
+"COMMODITY CODE",
+"Commodity Code"
+],
+[
+"noise",
+"um commodity code thanks",
+"Commodity Code"
+],
+[
+"clean",
+"can you tell me the commodity code of this contract",
+"Commodity Code"
+],
+[
+"typo",
+"can you tell me the commoity code of this contract",
+"Commodity Code"
+],
+[
+"upper",
+"CAN YOU TELL ME THE COMMODITY CODE OF THIS CONTRACT",
+"Commodity Code"
+],
+[
+"noise",
+"um can you tell me the commodity code of this contract thanks",
+"Commodity Code"
+],
+[
+"clean",
+"I need the commodity code please",
+"Commodity Code"
+],
+[
+"typo",
+"I need the cmmodity code please",
+"Commodity Code"
+],
+[
+"upper",
+"I NEED THE COMMODITY CODE PLEASE",
+"Commodity Code"
+],
+[
+"noise",
+"um I need the commodity code please thanks",
+"Commodity Code"
+],
+[
+"clean",
+"give me commodity code for this record",
+"Commodity Code"
+],
+[
+"typo",
+"give me comodity code for this record",
+"Commodity Code"
+],
+[
+"upper",
+"GIVE ME COMMODITY CODE FOR THIS RECORD",
+"Commodity Code"
+],
+[
+"noise",
+"um give me commodity code for this record thanks",
+"Commodity Code"
+],
+[
+"clean",
+"what is the base language",
+"Base Language"
+],
+[
+"typo",
+"what is the base laguage",
+"Base Language"
+],
+[
+"upper",
+"WHAT IS THE BASE LANGUAGE",
+"Base Language"
+],
+[
+"noise",
+"um what is the base language thanks",
+"Base Language"
+],
+[
+"clean",
+"show me the base language",
+"Base Language"
+],
+[
+"typo",
+"show me the base languzge",
+"Base Language"
+],
+[
+"upper",
+"SHOW ME THE BASE LANGUAGE",
+"Base Language"
+],
+[
+"noise",
+"um show me the base language thanks",
+"Base Language"
+],
+[
+"clean",
+"base language",
+"Base Language"
+],
+[
+"typo",
+"base languaye",
+"Base Language"
+],
+[
+"upper",
+"BASE LANGUAGE",
+"Base Language"
+],
+[
+"noise",
+"um base language thanks",
+"Base Language"
+],
+[
+"clean",
+"can you tell me the base language of this contract",
+"Base Language"
+],
+[
+"typo",
+"can you tell me the base languqge of this contract",
+"Base Language"
+],
+[
+"upper",
+"CAN YOU TELL ME THE BASE LANGUAGE OF THIS CONTRACT",
+"Base Language"
+],
+[
+"noise",
+"um can you tell me the base language of this contract thanks",
+"Base Language"
+],
+[
+"clean",
+"I need the base language please",
+"Base Language"
+],
+[
+"typo",
+"I need the base languae please",
+"Base Language"
+],
+[
+"upper",
+"I NEED THE BASE LANGUAGE PLEASE",
+"Base Language"
+],
+[
+"noise",
+"um I need the base language please thanks",
+"Base Language"
+],
+[
+"clean",
+"give me base language for this record",
+"Base Language"
+],
+[
+"typo",
+"give me base languaeg for this record",
+"Base Language"
+],
+[
+"upper",
+"GIVE ME BASE LANGUAGE FOR THIS RECORD",
+"Base Language"
+],
+[
+"noise",
+"um give me base language for this record thanks",
+"Base Language"
+],
+[
+"clean",
+"what is the country delivered to",
+"Country Delivered To"
+],
+[
+"typo",
+"what is the country delivrred to",
+"Country Delivered To"
+],
+[
+"upper",
+"WHAT IS THE COUNTRY DELIVERED TO",
+"Country Delivered To"
+],
+[
+"noise",
+"um what is the country delivered to thanks",
+"Country Delivered To"
+],
+[
+"clean",
+"show me the country delivered to",
+"Country Delivered To"
+],
+[
+"typo",
+"show me the ciuntry delivered to",
+"Country Delivered To"
+],
+[
+"upper",
+"SHOW ME THE COUNTRY DELIVERED TO",
+"Country Delivered To"
+],
+[
+"noise",
+"um show me the country delivered to thanks",
+"Country Delivered To"
+],
+[
+"clean",
+"country delivered to",
+"Country Delivered To"
+],
+[
+"typo",
+"country deivered to",
+"Country Delivered To"
+],
+[
+"upper",
+"COUNTRY DELIVERED TO",
+"Country Delivered To"
+],
+[
+"noise",
+"um country delivered to thanks",
+"Country Delivered To"
+],
+[
+"clean",
+"can you tell me the country delivered to of this contract",
+"Country Delivered To"
+],
+[
+"typo",
+"can you tell me the country delviered to of this contract",
+"Country Delivered To"
+],
+[
+"upper",
+"CAN YOU TELL ME THE COUNTRY DELIVERED TO OF THIS CONTRACT",
+"Country Delivered To"
+],
+[
+"noise",
+"um can you tell me the country delivered to of this contract thanks",
+"Country Delivered To"
+],
+[
+"clean",
+"I need the country delivered to please",
+"Country Delivered To"
+],
+[
+"typo",
+"I need the country delvered to please",
+"Country Delivered To"
+],
+[
+"upper",
+"I NEED THE COUNTRY DELIVERED TO PLEASE",
+"Country Delivered To"
+],
+[
+"noise",
+"um I need the country delivered to please thanks",
+"Country Delivered To"
+],
+[
+"clean",
+"give me country delivered to for this record",
+"Country Delivered To"
+],
+[
+"typo",
+"give me ckuntry delivered to for this record",
+"Country Delivered To"
+],
+[
+"upper",
+"GIVE ME COUNTRY DELIVERED TO FOR THIS RECORD",
+"Country Delivered To"
+],
+[
+"noise",
+"um give me country delivered to for this record thanks",
+"Country Delivered To"
+],
+[
+"clean",
+"what is the business unit",
+"Business Unit (Departments)"
+],
+[
+"typo",
+"what is the businss unit",
+"Business Unit (Departments)"
+],
+[
+"upper",
+"WHAT IS THE BUSINESS UNIT",
+"Business Unit (Departments)"
+],
+[
+"noise",
+"um what is the business unit thanks",
+"Business Unit (Departments)"
+],
+[
+"clean",
+"show me the business unit",
+"Business Unit (Departments)"
+],
+[
+"typo",
+"show me the busjness unit",
+"Business Unit (Departments)"
+],
+[
+"upper",
+"SHOW ME THE BUSINESS UNIT",
+"Business Unit (Departments)"
+],
+[
+"noise",
+"um show me the business unit thanks",
+"Business Unit (Departments)"
+],
+[
+"clean",
+"business unit",
+"Business Unit (Departments)"
+],
+[
+"typo",
+"bsuiness unit",
+"Business Unit (Departments)"
+],
+[
+"upper",
+"BUSINESS UNIT",
+"Business Unit (Departments)"
+],
+[
+"noise",
+"um business unit thanks",
+"Business Unit (Departments)"
+],
+[
+"clean",
+"can you tell me the business unit of this contract",
+"Business Unit (Departments)"
+],
+[
+"typo",
+"can you tell me the busibess unit of this contract",
+"Business Unit (Departments)"
+],
+[
+"upper",
+"CAN YOU TELL ME THE BUSINESS UNIT OF THIS CONTRACT",
+"Business Unit (Departments)"
+],
+[
+"noise",
+"um can you tell me the business unit of this contract thanks",
+"Business Unit (Departments)"
+],
+[
+"clean",
+"I need the business unit please",
+"Business Unit (Departments)"
+],
+[
+"typo",
+"I need the buisness unit please",
+"Business Unit (Departments)"
+],
+[
+"upper",
+"I NEED THE BUSINESS UNIT PLEASE",
+"Business Unit (Departments)"
+],
+[
+"noise",
+"um I need the business unit please thanks",
+"Business Unit (Departments)"
+],
+[
+"clean",
+"give me business unit for this record",
+"Business Unit (Departments)"
+],
+[
+"typo",
+"give me businss unit for this record",
+"Business Unit (Departments)"
+],
+[
+"upper",
+"GIVE ME BUSINESS UNIT FOR THIS RECORD",
+"Business Unit (Departments)"
+],
+[
+"noise",
+"um give me business unit for this record thanks",
+"Business Unit (Departments)"
+],
+[
+"clean",
+"what is the access control",
+"Access Control"
+],
+[
+"typo",
+"what is the access control",
+"Access Control"
+],
+[
+"upper",
+"WHAT IS THE ACCESS CONTROL",
+"Access Control"
+],
+[
+"noise",
+"um what is the access control thanks",
+"Access Control"
+],
+[
+"clean",
+"show me the access control",
+"Access Control"
+],
+[
+"typo",
+"show me the access control",
+"Access Control"
+],
+[
+"upper",
+"SHOW ME THE ACCESS CONTROL",
+"Access Control"
+],
+[
+"noise",
+"um show me the access control thanks",
+"Access Control"
+],
+[
+"clean",
+"access control",
+"Access Control"
+],
+[
+"typo",
+"avcess control",
+"Access Control"
+],
+[
+"upper",
+"ACCESS CONTROL",
+"Access Control"
+],
+[
+"noise",
+"um access control thanks",
+"Access Control"
+],
+[
+"clean",
+"can you tell me the access control of this contract",
+"Access Control"
+],
+[
+"typo",
+"can you tell me the access conrrol of this contract",
+"Access Control"
+],
+[
+"upper",
+"CAN YOU TELL ME THE ACCESS CONTROL OF THIS CONTRACT",
+"Access Control"
+],
+[
+"noise",
+"um can you tell me the access control of this contract thanks",
+"Access Control"
+],
+[
+"clean",
+"I need the access control please",
+"Access Control"
+],
+[
+"typo",
+"I need the accezs control please",
+"Access Control"
+],
+[
+"upper",
+"I NEED THE ACCESS CONTROL PLEASE",
+"Access Control"
+],
+[
+"noise",
+"um I need the access control please thanks",
+"Access Control"
+],
+[
+"clean",
+"give me access control for this record",
+"Access Control"
+],
+[
+"typo",
+"give me access conrrol for this record",
+"Access Control"
+],
+[
+"upper",
+"GIVE ME ACCESS CONTROL FOR THIS RECORD",
+"Access Control"
+],
+[
+"noise",
+"um give me access control for this record thanks",
+"Access Control"
+],
+[
+"clean",
+"what is the allow ad hoc spend",
+"Allow Ad hoc Spend"
+],
+[
+"typo",
+"what is the alow ad hoc spend",
+"Allow Ad hoc Spend"
+],
+[
+"upper",
+"WHAT IS THE ALLOW AD HOC SPEND",
+"Allow Ad hoc Spend"
+],
+[
+"noise",
+"um what is the allow ad hoc spend thanks",
+"Allow Ad hoc Spend"
+],
+[
+"clean",
+"show me the allow ad hoc spend",
+"Allow Ad hoc Spend"
+],
+[
+"typo",
+"show me the allow ad hoc spehd",
+"Allow Ad hoc Spend"
+],
+[
+"upper",
+"SHOW ME THE ALLOW AD HOC SPEND",
+"Allow Ad hoc Spend"
+],
+[
+"noise",
+"um show me the allow ad hoc spend thanks",
+"Allow Ad hoc Spend"
+],
+[
+"clean",
+"allow ad hoc spend",
+"Allow Ad hoc Spend"
+],
+[
+"typo",
+"allow ad hoc sprnd",
+"Allow Ad hoc Spend"
+],
+[
+"upper",
+"ALLOW AD HOC SPEND",
+"Allow Ad hoc Spend"
+],
+[
+"noise",
+"um allow ad hoc spend thanks",
+"Allow Ad hoc Spend"
+],
+[
+"clean",
+"can you tell me the allow ad hoc spend of this contract",
+"Allow Ad hoc Spend"
+],
+[
+"typo",
+"can you tell me the aloow ad hoc spend of this contract",
+"Allow Ad hoc Spend"
+],
+[
+"upper",
+"CAN YOU TELL ME THE ALLOW AD HOC SPEND OF THIS CONTRACT",
+"Allow Ad hoc Spend"
+],
+[
+"noise",
+"um can you tell me the allow ad hoc spend of this contract thanks",
+"Allow Ad hoc Spend"
+],
+[
+"clean",
+"I need the allow ad hoc spend please",
+"Allow Ad hoc Spend"
+],
+[
+"typo",
+"I need the allw ad hoc spend please",
+"Allow Ad hoc Spend"
+],
+[
+"upper",
+"I NEED THE ALLOW AD HOC SPEND PLEASE",
+"Allow Ad hoc Spend"
+],
+[
+"noise",
+"um I need the allow ad hoc spend please thanks",
+"Allow Ad hoc Spend"
+],
+[
+"clean",
+"give me allow ad hoc spend for this record",
+"Allow Ad hoc Spend"
+],
+[
+"typo",
+"give me allow ad hoc spnd for this record",
+"Allow Ad hoc Spend"
+],
+[
+"upper",
+"GIVE ME ALLOW AD HOC SPEND FOR THIS RECORD",
+"Allow Ad hoc Spend"
+],
+[
+"noise",
+"um give me allow ad hoc spend for this record thanks",
+"Allow Ad hoc Spend"
+],
+[
+"clean",
+"what is the description",
+"Description"
+],
+[
+"typo",
+"what is the deacription",
+"Description"
+],
+[
+"upper",
+"WHAT IS THE DESCRIPTION",
+"Description"
+],
+[
+"noise",
+"um what is the description thanks",
+"Description"
+],
+[
+"clean",
+"show me the description",
+"Description"
+],
+[
+"typo",
+"show me the descrpition",
+"Description"
+],
+[
+"upper",
+"SHOW ME THE DESCRIPTION",
+"Description"
+],
+[
+"noise",
+"um show me the description thanks",
+"Description"
+],
+[
+"clean",
+"description",
+"Description"
+],
+[
+"typo",
+"descripion",
+"Description"
+],
+[
+"upper",
+"DESCRIPTION",
+"Description"
+],
+[
+"noise",
+"um description thanks",
+"Description"
+],
+[
+"clean",
+"can you tell me the description of this contract",
+"Description"
+],
+[
+"typo",
+"can you tell me the descriptoin of this contract",
+"Description"
+],
+[
+"upper",
+"CAN YOU TELL ME THE DESCRIPTION OF THIS CONTRACT",
+"Description"
+],
+[
+"noise",
+"um can you tell me the description of this contract thanks",
+"Description"
+],
+[
+"clean",
+"I need the description please",
+"Description"
+],
+[
+"typo",
+"I need the descriptin please",
+"Description"
+],
+[
+"upper",
+"I NEED THE DESCRIPTION PLEASE",
+"Description"
+],
+[
+"noise",
+"um I need the description please thanks",
+"Description"
+],
+[
+"clean",
+"give me description for this record",
+"Description"
+],
+[
+"typo",
+"give me descrption for this record",
+"Description"
+],
+[
+"upper",
+"GIVE ME DESCRIPTION FOR THIS RECORD",
+"Description"
+],
+[
+"noise",
+"um give me description for this record thanks",
+"Description"
+],
+[
+"clean",
+"what is the contract amount",
+"Contract Amount"
+],
+[
+"typo",
+"what is the contdact amount",
+"Contract Amount"
+],
+[
+"upper",
+"WHAT IS THE CONTRACT AMOUNT",
+"Contract Amount"
+],
+[
+"noise",
+"um what is the contract amount thanks",
+"Contract Amount"
+],
+[
+"clean",
+"show me the contract amount",
+"Contract Amount"
+],
+[
+"typo",
+"show me the contact amount",
+"Contract Amount"
+],
+[
+"upper",
+"SHOW ME THE CONTRACT AMOUNT",
+"Contract Amount"
+],
+[
+"noise",
+"um show me the contract amount thanks",
+"Contract Amount"
+],
+[
+"clean",
+"contract amount",
+"Contract Amount"
+],
+[
+"typo",
+"contract amojnt",
+"Contract Amount"
+],
+[
+"upper",
+"CONTRACT AMOUNT",
+"Contract Amount"
+],
+[
+"noise",
+"um contract amount thanks",
+"Contract Amount"
+],
+[
+"clean",
+"can you tell me the contract amount of this contract",
+"Contract Amount"
+],
+[
+"typo",
+"can you tell me the contract amunt of this contract",
+"Contract Amount"
+],
+[
+"upper",
+"CAN YOU TELL ME THE CONTRACT AMOUNT OF THIS CONTRACT",
+"Contract Amount"
+],
+[
+"noise",
+"um can you tell me the contract amount of this contract thanks",
+"Contract Amount"
+],
+[
+"clean",
+"I need the contract amount please",
+"Contract Amount"
+],
+[
+"typo",
+"I need the contrwct amount please",
+"Contract Amount"
+],
+[
+"upper",
+"I NEED THE CONTRACT AMOUNT PLEASE",
+"Contract Amount"
+],
+[
+"noise",
+"um I need the contract amount please thanks",
+"Contract Amount"
+],
+[
+"clean",
+"give me contract amount for this record",
+"Contract Amount"
+],
+[
+"typo",
+"give me contract amoujt for this record",
+"Contract Amount"
+],
+[
+"upper",
+"GIVE ME CONTRACT AMOUNT FOR THIS RECORD",
+"Contract Amount"
+],
+[
+"noise",
+"um give me contract amount for this record thanks",
+"Contract Amount"
+],
+[
+"clean",
+"what is the is this a prepaid engagement?",
+"Is this a Prepaid Engagement?"
+],
+[
+"typo",
+"what is the is this a prelaid engagement?",
+"Is this a Prepaid Engagement?"
+],
+[
+"upper",
+"WHAT IS THE IS THIS A PREPAID ENGAGEMENT?",
+"Is this a Prepaid Engagement?"
+],
+[
+"noise",
+"um what is the is this a prepaid engagement? thanks",
+"Is this a Prepaid Engagement?"
+],
+[
+"clean",
+"show me the is this a prepaid engagement?",
+"Is this a Prepaid Engagement?"
+],
+[
+"typo",
+"show me the is this a prpeaid engagement?",
+"Is this a Prepaid Engagement?"
+],
+[
+"upper",
+"SHOW ME THE IS THIS A PREPAID ENGAGEMENT?",
+"Is this a Prepaid Engagement?"
+],
+[
+"noise",
+"um show me the is this a prepaid engagement? thanks",
+"Is this a Prepaid Engagement?"
+],
+[
+"clean",
+"is this a prepaid engagement?",
+"Is this a Prepaid Engagement?"
+],
+[
+"typo",
+"is this a prepadi engagement?",
+"Is this a Prepaid Engagement?"
+],
+[
+"upper",
+"IS THIS A PREPAID ENGAGEMENT?",
+"Is this a Prepaid Engagement?"
+],
+[
+"noise",
+"um is this a prepaid engagement? thanks",
+"Is this a Prepaid Engagement?"
+],
+[
+"clean",
+"can you tell me the is this a prepaid engagement? of this contract",
+"Is this a Prepaid Engagement?"
+],
+[
+"typo",
+"can you tell me the is this a prrpaid engagement? of this contract",
+"Is this a Prepaid Engagement?"
+],
+[
+"upper",
+"CAN YOU TELL ME THE IS THIS A PREPAID ENGAGEMENT? OF THIS CONTRACT",
+"Is this a Prepaid Engagement?"
+],
+[
+"noise",
+"um can you tell me the is this a prepaid engagement? of this contract thanks",
+"Is this a Prepaid Engagement?"
+],
+[
+"clean",
+"I need the is this a prepaid engagement? please",
+"Is this a Prepaid Engagement?"
+],
+[
+"typo",
+"I need the is this a pepaid engagement? please",
+"Is this a Prepaid Engagement?"
+],
+[
+"upper",
+"I NEED THE IS THIS A PREPAID ENGAGEMENT? PLEASE",
+"Is this a Prepaid Engagement?"
+],
+[
+"noise",
+"um I need the is this a prepaid engagement? please thanks",
+"Is this a Prepaid Engagement?"
+],
+[
+"clean",
+"give me is this a prepaid engagement? for this record",
+"Is this a Prepaid Engagement?"
+],
+[
+"typo",
+"give me is this a preoaid engagement? for this record",
+"Is this a Prepaid Engagement?"
+],
+[
+"upper",
+"GIVE ME IS THIS A PREPAID ENGAGEMENT? FOR THIS RECORD",
+"Is this a Prepaid Engagement?"
+],
+[
+"noise",
+"um give me is this a prepaid engagement? for this record thanks",
+"Is this a Prepaid Engagement?"
+],
+[
+"clean",
+"what is the process status",
+"Process Status"
+],
+[
+"typo",
+"what is the process statsu",
+"Process Status"
+],
+[
+"upper",
+"WHAT IS THE PROCESS STATUS",
+"Process Status"
+],
+[
+"noise",
+"um what is the process status thanks",
+"Process Status"
+],
+[
+"clean",
+"show me the process status",
+"Process Status"
+],
+[
+"typo",
+"show me the procses status",
+"Process Status"
+],
+[
+"upper",
+"SHOW ME THE PROCESS STATUS",
+"Process Status"
+],
+[
+"noise",
+"um show me the process status thanks",
+"Process Status"
+],
+[
+"clean",
+"process status",
+"Process Status"
+],
+[
+"typo",
+"process staus",
+"Process Status"
+],
+[
+"upper",
+"PROCESS STATUS",
+"Process Status"
+],
+[
+"noise",
+"um process status thanks",
+"Process Status"
+],
+[
+"clean",
+"can you tell me the process status of this contract",
+"Process Status"
+],
+[
+"typo",
+"can you tell me the process starus of this contract",
+"Process Status"
+],
+[
+"upper",
+"CAN YOU TELL ME THE PROCESS STATUS OF THIS CONTRACT",
+"Process Status"
+],
+[
+"noise",
+"um can you tell me the process status of this contract thanks",
+"Process Status"
+],
+[
+"clean",
+"I need the process status please",
+"Process Status"
+],
+[
+"typo",
+"I need the process satus please",
+"Process Status"
+],
+[
+"upper",
+"I NEED THE PROCESS STATUS PLEASE",
+"Process Status"
+],
+[
+"noise",
+"um I need the process status please thanks",
+"Process Status"
+],
+[
+"clean",
+"give me process status for this record",
+"Process Status"
+],
+[
+"typo",
+"give me process stauts for this record",
+"Process Status"
+],
+[
+"upper",
+"GIVE ME PROCESS STATUS FOR THIS RECORD",
+"Process Status"
+],
+[
+"noise",
+"um give me process status for this record thanks",
+"Process Status"
+],
+[
+"clean",
+"what is the related id",
+"Related ID"
+],
+[
+"typo",
+"what is the realted id",
+"Related ID"
+],
+[
+"upper",
+"WHAT IS THE RELATED ID",
+"Related ID"
+],
+[
+"noise",
+"um what is the related id thanks",
+"Related ID"
+],
+[
+"clean",
+"show me the related id",
+"Related ID"
+],
+[
+"typo",
+"show me the reoated id",
+"Related ID"
+],
+[
+"upper",
+"SHOW ME THE RELATED ID",
+"Related ID"
+],
+[
+"noise",
+"um show me the related id thanks",
+"Related ID"
+],
+[
+"clean",
+"related id",
+"Related ID"
+],
+[
+"typo",
+"repated id",
+"Related ID"
+],
+[
+"upper",
+"RELATED ID",
+"Related ID"
+],
+[
+"noise",
+"um related id thanks",
+"Related ID"
+],
+[
+"clean",
+"can you tell me the related id of this contract",
+"Related ID"
+],
+[
+"typo",
+"can you tell me the relaged id of this contract",
+"Related ID"
+],
+[
+"upper",
+"CAN YOU TELL ME THE RELATED ID OF THIS CONTRACT",
+"Related ID"
+],
+[
+"noise",
+"um can you tell me the related id of this contract thanks",
+"Related ID"
+],
+[
+"clean",
+"I need the related id please",
+"Related ID"
+],
+[
+"typo",
+"I need the reoated id please",
+"Related ID"
+],
+[
+"upper",
+"I NEED THE RELATED ID PLEASE",
+"Related ID"
+],
+[
+"noise",
+"um I need the related id please thanks",
+"Related ID"
+],
+[
+"clean",
+"give me related id for this record",
+"Related ID"
+],
+[
+"typo",
+"give me reated id for this record",
+"Related ID"
+],
+[
+"upper",
+"GIVE ME RELATED ID FOR THIS RECORD",
+"Related ID"
+],
+[
+"noise",
+"um give me related id for this record thanks",
+"Related ID"
+],
+[
+"clean",
+"what is the last published",
+"Last Published"
+],
+[
+"typo",
+"what is the last publishde",
+"Last Published"
+],
+[
+"upper",
+"WHAT IS THE LAST PUBLISHED",
+"Last Published"
+],
+[
+"noise",
+"um what is the last published thanks",
+"Last Published"
+],
+[
+"clean",
+"show me the last published",
+"Last Published"
+],
+[
+"typo",
+"show me the last puhlished",
+"Last Published"
+],
+[
+"upper",
+"SHOW ME THE LAST PUBLISHED",
+"Last Published"
+],
+[
+"noise",
+"um show me the last published thanks",
+"Last Published"
+],
+[
+"clean",
+"last published",
+"Last Published"
+],
+[
+"typo",
+"last publihed",
+"Last Published"
+],
+[
+"upper",
+"LAST PUBLISHED",
+"Last Published"
+],
+[
+"noise",
+"um last published thanks",
+"Last Published"
+],
+[
+"clean",
+"can you tell me the last published of this contract",
+"Last Published"
+],
+[
+"typo",
+"can you tell me the last publshed of this contract",
+"Last Published"
+],
+[
+"upper",
+"CAN YOU TELL ME THE LAST PUBLISHED OF THIS CONTRACT",
+"Last Published"
+],
+[
+"noise",
+"um can you tell me the last published of this contract thanks",
+"Last Published"
+],
+[
+"clean",
+"I need the last published please",
+"Last Published"
+],
+[
+"typo",
+"I need the last pbulished please",
+"Last Published"
+],
+[
+"upper",
+"I NEED THE LAST PUBLISHED PLEASE",
+"Last Published"
+],
+[
+"noise",
+"um I need the last published please thanks",
+"Last Published"
+],
+[
+"clean",
+"give me last published for this record",
+"Last Published"
+],
+[
+"typo",
+"give me last pulbished for this record",
+"Last Published"
+],
+[
+"upper",
+"GIVE ME LAST PUBLISHED FOR THIS RECORD",
+"Last Published"
+],
+[
+"noise",
+"um give me last published for this record thanks",
+"Last Published"
+],
+[
+"clean",
+"what is the date first published",
+"Date First Published"
+],
+[
+"typo",
+"what is the date first pulished",
+"Date First Published"
+],
+[
+"upper",
+"WHAT IS THE DATE FIRST PUBLISHED",
+"Date First Published"
+],
+[
+"noise",
+"um what is the date first published thanks",
+"Date First Published"
+],
+[
+"clean",
+"show me the date first published",
+"Date First Published"
+],
+[
+"typo",
+"show me the date fist published",
+"Date First Published"
+],
+[
+"upper",
+"SHOW ME THE DATE FIRST PUBLISHED",
+"Date First Published"
+],
+[
+"noise",
+"um show me the date first published thanks",
+"Date First Published"
+],
+[
+"clean",
+"date first published",
+"Date First Published"
+],
+[
+"typo",
+"date first publsihed",
+"Date First Published"
+],
+[
+"upper",
+"DATE FIRST PUBLISHED",
+"Date First Published"
+],
+[
+"noise",
+"um date first published thanks",
+"Date First Published"
+],
+[
+"clean",
+"can you tell me the date first published of this contract",
+"Date First Published"
+],
+[
+"typo",
+"can you tell me the date frst published of this contract",
+"Date First Published"
+],
+[
+"upper",
+"CAN YOU TELL ME THE DATE FIRST PUBLISHED OF THIS CONTRACT",
+"Date First Published"
+],
+[
+"noise",
+"um can you tell me the date first published of this contract thanks",
+"Date First Published"
+],
+[
+"clean",
+"I need the date first published please",
+"Date First Published"
+],
+[
+"typo",
+"I need the date forst published please",
+"Date First Published"
+],
+[
+"upper",
+"I NEED THE DATE FIRST PUBLISHED PLEASE",
+"Date First Published"
+],
+[
+"noise",
+"um I need the date first published please thanks",
+"Date First Published"
+],
+[
+"clean",
+"give me date first published for this record",
+"Date First Published"
+],
+[
+"typo",
+"give me date fist published for this record",
+"Date First Published"
+],
+[
+"upper",
+"GIVE ME DATE FIRST PUBLISHED FOR THIS RECORD",
+"Date First Published"
+],
+[
+"noise",
+"um give me date first published for this record thanks",
+"Date First Published"
+],
+[
+"clean",
+"what is the vendor contracting party",
+"Vendor Contracting Party"
+],
+[
+"typo",
+"what is the vendor contrcting party",
+"Vendor Contracting Party"
+],
+[
+"upper",
+"WHAT IS THE VENDOR CONTRACTING PARTY",
+"Vendor Contracting Party"
+],
+[
+"noise",
+"um what is the vendor contracting party thanks",
+"Vendor Contracting Party"
+],
+[
+"clean",
+"show me the vendor contracting party",
+"Vendor Contracting Party"
+],
+[
+"typo",
+"show me the venor contracting party",
+"Vendor Contracting Party"
+],
+[
+"upper",
+"SHOW ME THE VENDOR CONTRACTING PARTY",
+"Vendor Contracting Party"
+],
+[
+"noise",
+"um show me the vendor contracting party thanks",
+"Vendor Contracting Party"
+],
+[
+"clean",
+"vendor contracting party",
+"Vendor Contracting Party"
+],
+[
+"typo",
+"vnedor contracting party",
+"Vendor Contracting Party"
+],
+[
+"upper",
+"VENDOR CONTRACTING PARTY",
+"Vendor Contracting Party"
+],
+[
+"noise",
+"um vendor contracting party thanks",
+"Vendor Contracting Party"
+],
+[
+"clean",
+"can you tell me the vendor contracting party of this contract",
+"Vendor Contracting Party"
+],
+[
+"typo",
+"can you tell me the vendor contractign party of this contract",
+"Vendor Contracting Party"
+],
+[
+"upper",
+"CAN YOU TELL ME THE VENDOR CONTRACTING PARTY OF THIS CONTRACT",
+"Vendor Contracting Party"
+],
+[
+"noise",
+"um can you tell me the vendor contracting party of this contract thanks",
+"Vendor Contracting Party"
+],
+[
+"clean",
+"I need the vendor contracting party please",
+"Vendor Contracting Party"
+],
+[
+"typo",
+"I need the vendor contractjng party please",
+"Vendor Contracting Party"
+],
+[
+"upper",
+"I NEED THE VENDOR CONTRACTING PARTY PLEASE",
+"Vendor Contracting Party"
+],
+[
+"noise",
+"um I need the vendor contracting party please thanks",
+"Vendor Contracting Party"
+],
+[
+"clean",
+"give me vendor contracting party for this record",
+"Vendor Contracting Party"
+],
+[
+"typo",
+"give me vendkr contracting party for this record",
+"Vendor Contracting Party"
+],
+[
+"upper",
+"GIVE ME VENDOR CONTRACTING PARTY FOR THIS RECORD",
+"Vendor Contracting Party"
+],
+[
+"noise",
+"um give me vendor contracting party for this record thanks",
+"Vendor Contracting Party"
+],
+[
+"clean",
+"what is the vendor contact details",
+"Vendor contact details"
+],
+[
+"typo",
+"what is the vendor contact detils",
+"Vendor contact details"
+],
+[
+"upper",
+"WHAT IS THE VENDOR CONTACT DETAILS",
+"Vendor contact details"
+],
+[
+"noise",
+"um what is the vendor contact details thanks",
+"Vendor contact details"
+],
+[
+"clean",
+"show me the vendor contact details",
+"Vendor contact details"
+],
+[
+"typo",
+"show me the vendpr contact details",
+"Vendor contact details"
+],
+[
+"upper",
+"SHOW ME THE VENDOR CONTACT DETAILS",
+"Vendor contact details"
+],
+[
+"noise",
+"um show me the vendor contact details thanks",
+"Vendor contact details"
+],
+[
+"clean",
+"vendor contact details",
+"Vendor contact details"
+],
+[
+"typo",
+"vendor contat details",
+"Vendor contact details"
+],
+[
+"upper",
+"VENDOR CONTACT DETAILS",
+"Vendor contact details"
+],
+[
+"noise",
+"um vendor contact details thanks",
+"Vendor contact details"
+],
+[
+"clean",
+"can you tell me the vendor contact details of this contract",
+"Vendor contact details"
+],
+[
+"typo",
+"can you tell me the vednor contact details of this contract",
+"Vendor contact details"
+],
+[
+"upper",
+"CAN YOU TELL ME THE VENDOR CONTACT DETAILS OF THIS CONTRACT",
+"Vendor contact details"
+],
+[
+"noise",
+"um can you tell me the vendor contact details of this contract thanks",
+"Vendor contact details"
+],
+[
+"clean",
+"I need the vendor contact details please",
+"Vendor contact details"
+],
+[
+"typo",
+"I need the vendor contact detaisl please",
+"Vendor contact details"
+],
+[
+"upper",
+"I NEED THE VENDOR CONTACT DETAILS PLEASE",
+"Vendor contact details"
+],
+[
+"noise",
+"um I need the vendor contact details please thanks",
+"Vendor contact details"
+],
+[
+"clean",
+"give me vendor contact details for this record",
+"Vendor contact details"
+],
+[
+"typo",
+"give me vendor contact detais for this record",
+"Vendor contact details"
+],
+[
+"upper",
+"GIVE ME VENDOR CONTACT DETAILS FOR THIS RECORD",
+"Vendor contact details"
+],
+[
+"noise",
+"um give me vendor contact details for this record thanks",
+"Vendor contact details"
+],
+[
+"clean",
+"what is the contract group",
+"Contract Group"
+],
+[
+"typo",
+"what is the contrct group",
+"Contract Group"
+],
+[
+"upper",
+"WHAT IS THE CONTRACT GROUP",
+"Contract Group"
+],
+[
+"noise",
+"um what is the contract group thanks",
+"Contract Group"
+],
+[
+"clean",
+"show me the contract group",
+"Contract Group"
+],
+[
+"typo",
+"show me the contract grup",
+"Contract Group"
+],
+[
+"upper",
+"SHOW ME THE CONTRACT GROUP",
+"Contract Group"
+],
+[
+"noise",
+"um show me the contract group thanks",
+"Contract Group"
+],
+[
+"clean",
+"contract group",
+"Contract Group"
+],
+[
+"typo",
+"contract grojp",
+"Contract Group"
+],
+[
+"upper",
+"CONTRACT GROUP",
+"Contract Group"
+],
+[
+"noise",
+"um contract group thanks",
+"Contract Group"
+],
+[
+"clean",
+"can you tell me the contract group of this contract",
+"Contract Group"
+],
+[
+"typo",
+"can you tell me the contrct group of this contract",
+"Contract Group"
+],
+[
+"upper",
+"CAN YOU TELL ME THE CONTRACT GROUP OF THIS CONTRACT",
+"Contract Group"
+],
+[
+"noise",
+"um can you tell me the contract group of this contract thanks",
+"Contract Group"
+],
+[
+"clean",
+"I need the contract group please",
+"Contract Group"
+],
+[
+"typo",
+"I need the contract gropu please",
+"Contract Group"
+],
+[
+"upper",
+"I NEED THE CONTRACT GROUP PLEASE",
+"Contract Group"
+],
+[
+"noise",
+"um I need the contract group please thanks",
+"Contract Group"
+],
+[
+"clean",
+"give me contract group for this record",
+"Contract Group"
+],
+[
+"typo",
+"give me contact group for this record",
+"Contract Group"
+],
+[
+"upper",
+"GIVE ME CONTRACT GROUP FOR THIS RECORD",
+"Contract Group"
+],
+[
+"noise",
+"um give me contract group for this record thanks",
+"Contract Group"
+],
+[
+"clean",
+"what is the hierarchical type",
+"Hierarchical Type"
+],
+[
+"typo",
+"what is the hierarchival type",
+"Hierarchical Type"
+],
+[
+"upper",
+"WHAT IS THE HIERARCHICAL TYPE",
+"Hierarchical Type"
+],
+[
+"noise",
+"um what is the hierarchical type thanks",
+"Hierarchical Type"
+],
+[
+"clean",
+"show me the hierarchical type",
+"Hierarchical Type"
+],
+[
+"typo",
+"show me the hierarchival type",
+"Hierarchical Type"
+],
+[
+"upper",
+"SHOW ME THE HIERARCHICAL TYPE",
+"Hierarchical Type"
+],
+[
+"noise",
+"um show me the hierarchical type thanks",
+"Hierarchical Type"
+],
+[
+"clean",
+"hierarchical type",
+"Hierarchical Type"
+],
+[
+"typo",
+"hierarchjcal type",
+"Hierarchical Type"
+],
+[
+"upper",
+"HIERARCHICAL TYPE",
+"Hierarchical Type"
+],
+[
+"noise",
+"um hierarchical type thanks",
+"Hierarchical Type"
+],
+[
+"clean",
+"can you tell me the hierarchical type of this contract",
+"Hierarchical Type"
+],
+[
+"typo",
+"can you tell me the hierarchiacl type of this contract",
+"Hierarchical Type"
+],
+[
+"upper",
+"CAN YOU TELL ME THE HIERARCHICAL TYPE OF THIS CONTRACT",
+"Hierarchical Type"
+],
+[
+"noise",
+"um can you tell me the hierarchical type of this contract thanks",
+"Hierarchical Type"
+],
+[
+"clean",
+"I need the hierarchical type please",
+"Hierarchical Type"
+],
+[
+"typo",
+"I need the hierarcihcal type please",
+"Hierarchical Type"
+],
+[
+"upper",
+"I NEED THE HIERARCHICAL TYPE PLEASE",
+"Hierarchical Type"
+],
+[
+"noise",
+"um I need the hierarchical type please thanks",
+"Hierarchical Type"
+],
+[
+"clean",
+"give me hierarchical type for this record",
+"Hierarchical Type"
+],
+[
+"typo",
+"give me hierarchcial type for this record",
+"Hierarchical Type"
+],
+[
+"upper",
+"GIVE ME HIERARCHICAL TYPE FOR THIS RECORD",
+"Hierarchical Type"
+],
+[
+"noise",
+"um give me hierarchical type for this record thanks",
+"Hierarchical Type"
+],
+[
+"clean",
+"what is the agreement type",
+"Agreement Type"
+],
+[
+"typo",
+"what is the agreement type",
+"Agreement Type"
+],
+[
+"upper",
+"WHAT IS THE AGREEMENT TYPE",
+"Agreement Type"
+],
+[
+"noise",
+"um what is the agreement type thanks",
+"Agreement Type"
+],
+[
+"clean",
+"show me the agreement type",
+"Agreement Type"
+],
+[
+"typo",
+"show me the agreeemnt type",
+"Agreement Type"
+],
+[
+"upper",
+"SHOW ME THE AGREEMENT TYPE",
+"Agreement Type"
+],
+[
+"noise",
+"um show me the agreement type thanks",
+"Agreement Type"
+],
+[
+"clean",
+"agreement type",
+"Agreement Type"
+],
+[
+"typo",
+"agerement type",
+"Agreement Type"
+],
+[
+"upper",
+"AGREEMENT TYPE",
+"Agreement Type"
+],
+[
+"noise",
+"um agreement type thanks",
+"Agreement Type"
+],
+[
+"clean",
+"can you tell me the agreement type of this contract",
+"Agreement Type"
+],
+[
+"typo",
+"can you tell me the agrwement type of this contract",
+"Agreement Type"
+],
+[
+"upper",
+"CAN YOU TELL ME THE AGREEMENT TYPE OF THIS CONTRACT",
+"Agreement Type"
+],
+[
+"noise",
+"um can you tell me the agreement type of this contract thanks",
+"Agreement Type"
+],
+[
+"clean",
+"I need the agreement type please",
+"Agreement Type"
+],
+[
+"typo",
+"I need the agdeement type please",
+"Agreement Type"
+],
+[
+"upper",
+"I NEED THE AGREEMENT TYPE PLEASE",
+"Agreement Type"
+],
+[
+"noise",
+"um I need the agreement type please thanks",
+"Agreement Type"
+],
+[
+"clean",
+"give me agreement type for this record",
+"Agreement Type"
+],
+[
+"typo",
+"give me agreemnet type for this record",
+"Agreement Type"
+],
+[
+"upper",
+"GIVE ME AGREEMENT TYPE FOR THIS RECORD",
+"Agreement Type"
+],
+[
+"noise",
+"um give me agreement type for this record thanks",
+"Agreement Type"
+],
+[
+"clean",
+"what is the material group",
+"Material Group"
+],
+[
+"typo",
+"what is the material gropu",
+"Material Group"
+],
+[
+"upper",
+"WHAT IS THE MATERIAL GROUP",
+"Material Group"
+],
+[
+"noise",
+"um what is the material group thanks",
+"Material Group"
+],
+[
+"clean",
+"show me the material group",
+"Material Group"
+],
+[
+"typo",
+"show me the materail group",
+"Material Group"
+],
+[
+"upper",
+"SHOW ME THE MATERIAL GROUP",
+"Material Group"
+],
+[
+"noise",
+"um show me the material group thanks",
+"Material Group"
+],
+[
+"clean",
+"material group",
+"Material Group"
+],
+[
+"typo",
+"mateial group",
+"Material Group"
+],
+[
+"upper",
+"MATERIAL GROUP",
+"Material Group"
+],
+[
+"noise",
+"um material group thanks",
+"Material Group"
+],
+[
+"clean",
+"can you tell me the material group of this contract",
+"Material Group"
+],
+[
+"typo",
+"can you tell me the materal group of this contract",
+"Material Group"
+],
+[
+"upper",
+"CAN YOU TELL ME THE MATERIAL GROUP OF THIS CONTRACT",
+"Material Group"
+],
+[
+"noise",
+"um can you tell me the material group of this contract thanks",
+"Material Group"
+],
+[
+"clean",
+"I need the material group please",
+"Material Group"
+],
+[
+"typo",
+"I need the material groip please",
+"Material Group"
+],
+[
+"upper",
+"I NEED THE MATERIAL GROUP PLEASE",
+"Material Group"
+],
+[
+"noise",
+"um I need the material group please thanks",
+"Material Group"
+],
+[
+"clean",
+"give me material group for this record",
+"Material Group"
+],
+[
+"typo",
+"give me mateial group for this record",
+"Material Group"
+],
+[
+"upper",
+"GIVE ME MATERIAL GROUP FOR THIS RECORD",
+"Material Group"
+],
+[
+"noise",
+"um give me material group for this record thanks",
+"Material Group"
+],
+[
+"clean",
+"what is the agreement date",
+"Agreement Date"
+],
+[
+"typo",
+"what is the agreemet date",
+"Agreement Date"
+],
+[
+"upper",
+"WHAT IS THE AGREEMENT DATE",
+"Agreement Date"
+],
+[
+"noise",
+"um what is the agreement date thanks",
+"Agreement Date"
+],
+[
+"clean",
+"show me the agreement date",
+"Agreement Date"
+],
+[
+"typo",
+"show me the agreekent date",
+"Agreement Date"
+],
+[
+"upper",
+"SHOW ME THE AGREEMENT DATE",
+"Agreement Date"
+],
+[
+"noise",
+"um show me the agreement date thanks",
+"Agreement Date"
+],
+[
+"clean",
+"agreement date",
+"Agreement Date"
+],
+[
+"typo",
+"agreekent date",
+"Agreement Date"
+],
+[
+"upper",
+"AGREEMENT DATE",
+"Agreement Date"
+],
+[
+"noise",
+"um agreement date thanks",
+"Agreement Date"
+],
+[
+"clean",
+"can you tell me the agreement date of this contract",
+"Agreement Date"
+],
+[
+"typo",
+"can you tell me the ageement date of this contract",
+"Agreement Date"
+],
+[
+"upper",
+"CAN YOU TELL ME THE AGREEMENT DATE OF THIS CONTRACT",
+"Agreement Date"
+],
+[
+"noise",
+"um can you tell me the agreement date of this contract thanks",
+"Agreement Date"
+],
+[
+"clean",
+"I need the agreement date please",
+"Agreement Date"
+],
+[
+"typo",
+"I need the agerement date please",
+"Agreement Date"
+],
+[
+"upper",
+"I NEED THE AGREEMENT DATE PLEASE",
+"Agreement Date"
+],
+[
+"noise",
+"um I need the agreement date please thanks",
+"Agreement Date"
+],
+[
+"clean",
+"give me agreement date for this record",
+"Agreement Date"
+],
+[
+"typo",
+"give me agdeement date for this record",
+"Agreement Date"
+],
+[
+"upper",
+"GIVE ME AGREEMENT DATE FOR THIS RECORD",
+"Agreement Date"
+],
+[
+"noise",
+"um give me agreement date for this record thanks",
+"Agreement Date"
+],
+[
+"clean",
+"what is the mode of payment",
+"Mode of Payment"
+],
+[
+"typo",
+"what is the mode of pagment",
+"Mode of Payment"
+],
+[
+"upper",
+"WHAT IS THE MODE OF PAYMENT",
+"Mode of Payment"
+],
+[
+"noise",
+"um what is the mode of payment thanks",
+"Mode of Payment"
+],
+[
+"clean",
+"show me the mode of payment",
+"Mode of Payment"
+],
+[
+"typo",
+"show me the mode of payemnt",
+"Mode of Payment"
+],
+[
+"upper",
+"SHOW ME THE MODE OF PAYMENT",
+"Mode of Payment"
+],
+[
+"noise",
+"um show me the mode of payment thanks",
+"Mode of Payment"
+],
+[
+"clean",
+"mode of payment",
+"Mode of Payment"
+],
+[
+"typo",
+"mode of paymnet",
+"Mode of Payment"
+],
+[
+"upper",
+"MODE OF PAYMENT",
+"Mode of Payment"
+],
+[
+"noise",
+"um mode of payment thanks",
+"Mode of Payment"
+],
+[
+"clean",
+"can you tell me the mode of payment of this contract",
+"Mode of Payment"
+],
+[
+"typo",
+"can you tell me the mode of pamyent of this contract",
+"Mode of Payment"
+],
+[
+"upper",
+"CAN YOU TELL ME THE MODE OF PAYMENT OF THIS CONTRACT",
+"Mode of Payment"
+],
+[
+"noise",
+"um can you tell me the mode of payment of this contract thanks",
+"Mode of Payment"
+],
+[
+"clean",
+"I need the mode of payment please",
+"Mode of Payment"
+],
+[
+"typo",
+"I need the mode of pwyment please",
+"Mode of Payment"
+],
+[
+"upper",
+"I NEED THE MODE OF PAYMENT PLEASE",
+"Mode of Payment"
+],
+[
+"noise",
+"um I need the mode of payment please thanks",
+"Mode of Payment"
+],
+[
+"clean",
+"give me mode of payment for this record",
+"Mode of Payment"
+],
+[
+"typo",
+"give me mode of pyment for this record",
+"Mode of Payment"
+],
+[
+"upper",
+"GIVE ME MODE OF PAYMENT FOR THIS RECORD",
+"Mode of Payment"
+],
+[
+"noise",
+"um give me mode of payment for this record thanks",
+"Mode of Payment"
+],
+[
+"clean",
+"what is the gl account",
+"GL Account"
+],
+[
+"typo",
+"what is the gl accout",
+"GL Account"
+],
+[
+"upper",
+"WHAT IS THE GL ACCOUNT",
+"GL Account"
+],
+[
+"noise",
+"um what is the gl account thanks",
+"GL Account"
+],
+[
+"clean",
+"show me the gl account",
+"GL Account"
+],
+[
+"typo",
+"show me the gl account",
+"GL Account"
+],
+[
+"upper",
+"SHOW ME THE GL ACCOUNT",
+"GL Account"
+],
+[
+"noise",
+"um show me the gl account thanks",
+"GL Account"
+],
+[
+"clean",
+"gl account",
+"GL Account"
+],
+[
+"typo",
+"gl avcount",
+"GL Account"
+],
+[
+"upper",
+"GL ACCOUNT",
+"GL Account"
+],
+[
+"noise",
+"um gl account thanks",
+"GL Account"
+],
+[
+"clean",
+"can you tell me the gl account of this contract",
+"GL Account"
+],
+[
+"typo",
+"can you tell me the gl acxount of this contract",
+"GL Account"
+],
+[
+"upper",
+"CAN YOU TELL ME THE GL ACCOUNT OF THIS CONTRACT",
+"GL Account"
+],
+[
+"noise",
+"um can you tell me the gl account of this contract thanks",
+"GL Account"
+],
+[
+"clean",
+"I need the gl account please",
+"GL Account"
+],
+[
+"typo",
+"I need the gl acfount please",
+"GL Account"
+],
+[
+"upper",
+"I NEED THE GL ACCOUNT PLEASE",
+"GL Account"
+],
+[
+"noise",
+"um I need the gl account please thanks",
+"GL Account"
+],
+[
+"clean",
+"give me gl account for this record",
+"GL Account"
+],
+[
+"typo",
+"give me gl accouht for this record",
+"GL Account"
+],
+[
+"upper",
+"GIVE ME GL ACCOUNT FOR THIS RECORD",
+"GL Account"
+],
+[
+"noise",
+"um give me gl account for this record thanks",
+"GL Account"
+],
+[
+"clean",
+"what is the cost center",
+"Cost Center"
+],
+[
+"typo",
+"what is the cost cdnter",
+"Cost Center"
+],
+[
+"upper",
+"WHAT IS THE COST CENTER",
+"Cost Center"
+],
+[
+"noise",
+"um what is the cost center thanks",
+"Cost Center"
+],
+[
+"clean",
+"show me the cost center",
+"Cost Center"
+],
+[
+"typo",
+"show me the cost centre",
+"Cost Center"
+],
+[
+"upper",
+"SHOW ME THE COST CENTER",
+"Cost Center"
+],
+[
+"noise",
+"um show me the cost center thanks",
+"Cost Center"
+],
+[
+"clean",
+"cost center",
+"Cost Center"
+],
+[
+"typo",
+"cost centdr",
+"Cost Center"
+],
+[
+"upper",
+"COST CENTER",
+"Cost Center"
+],
+[
+"noise",
+"um cost center thanks",
+"Cost Center"
+],
+[
+"clean",
+"can you tell me the cost center of this contract",
+"Cost Center"
+],
+[
+"typo",
+"can you tell me the cost csnter of this contract",
+"Cost Center"
+],
+[
+"upper",
+"CAN YOU TELL ME THE COST CENTER OF THIS CONTRACT",
+"Cost Center"
+],
+[
+"noise",
+"um can you tell me the cost center of this contract thanks",
+"Cost Center"
+],
+[
+"clean",
+"I need the cost center please",
+"Cost Center"
+],
+[
+"typo",
+"I need the cost centre please",
+"Cost Center"
+],
+[
+"upper",
+"I NEED THE COST CENTER PLEASE",
+"Cost Center"
+],
+[
+"noise",
+"um I need the cost center please thanks",
+"Cost Center"
+],
+[
+"clean",
+"give me cost center for this record",
+"Cost Center"
+],
+[
+"typo",
+"give me cost centsr for this record",
+"Cost Center"
+],
+[
+"upper",
+"GIVE ME COST CENTER FOR THIS RECORD",
+"Cost Center"
+],
+[
+"noise",
+"um give me cost center for this record thanks",
+"Cost Center"
+],
+[
+"clean",
+"what is the spend type",
+"Spend Type"
+],
+[
+"typo",
+"what is the spejd type",
+"Spend Type"
+],
+[
+"upper",
+"WHAT IS THE SPEND TYPE",
+"Spend Type"
+],
+[
+"noise",
+"um what is the spend type thanks",
+"Spend Type"
+],
+[
+"clean",
+"show me the spend type",
+"Spend Type"
+],
+[
+"typo",
+"show me the sped type",
+"Spend Type"
+],
+[
+"upper",
+"SHOW ME THE SPEND TYPE",
+"Spend Type"
+],
+[
+"noise",
+"um show me the spend type thanks",
+"Spend Type"
+],
+[
+"clean",
+"spend type",
+"Spend Type"
+],
+[
+"typo",
+"sped type",
+"Spend Type"
+],
+[
+"upper",
+"SPEND TYPE",
+"Spend Type"
+],
+[
+"noise",
+"um spend type thanks",
+"Spend Type"
+],
+[
+"clean",
+"can you tell me the spend type of this contract",
+"Spend Type"
+],
+[
+"typo",
+"can you tell me the sped type of this contract",
+"Spend Type"
+],
+[
+"upper",
+"CAN YOU TELL ME THE SPEND TYPE OF THIS CONTRACT",
+"Spend Type"
+],
+[
+"noise",
+"um can you tell me the spend type of this contract thanks",
+"Spend Type"
+],
+[
+"clean",
+"I need the spend type please",
+"Spend Type"
+],
+[
+"typo",
+"I need the spned type please",
+"Spend Type"
+],
+[
+"upper",
+"I NEED THE SPEND TYPE PLEASE",
+"Spend Type"
+],
+[
+"noise",
+"um I need the spend type please thanks",
+"Spend Type"
+],
+[
+"clean",
+"give me spend type for this record",
+"Spend Type"
+],
+[
+"typo",
+"give me sped type for this record",
+"Spend Type"
+],
+[
+"upper",
+"GIVE ME SPEND TYPE FOR THIS RECORD",
+"Spend Type"
+],
+[
+"noise",
+"um give me spend type for this record thanks",
+"Spend Type"
+],
+[
+"clean",
+"what is the price protections",
+"Price Protections"
+],
+[
+"typo",
+"what is the prkce protections",
+"Price Protections"
+],
+[
+"upper",
+"WHAT IS THE PRICE PROTECTIONS",
+"Price Protections"
+],
+[
+"noise",
+"um what is the price protections thanks",
+"Price Protections"
+],
+[
+"clean",
+"show me the price protections",
+"Price Protections"
+],
+[
+"typo",
+"show me the price protectoons",
+"Price Protections"
+],
+[
+"upper",
+"SHOW ME THE PRICE PROTECTIONS",
+"Price Protections"
+],
+[
+"noise",
+"um show me the price protections thanks",
+"Price Protections"
+],
+[
+"clean",
+"price protections",
+"Price Protections"
+],
+[
+"typo",
+"prixe protections",
+"Price Protections"
+],
+[
+"upper",
+"PRICE PROTECTIONS",
+"Price Protections"
+],
+[
+"noise",
+"um price protections thanks",
+"Price Protections"
+],
+[
+"clean",
+"can you tell me the price protections of this contract",
+"Price Protections"
+],
+[
+"typo",
+"can you tell me the price protetcions of this contract",
+"Price Protections"
+],
+[
+"upper",
+"CAN YOU TELL ME THE PRICE PROTECTIONS OF THIS CONTRACT",
+"Price Protections"
+],
+[
+"noise",
+"um can you tell me the price protections of this contract thanks",
+"Price Protections"
+],
+[
+"clean",
+"I need the price protections please",
+"Price Protections"
+],
+[
+"typo",
+"I need the pirce protections please",
+"Price Protections"
+],
+[
+"upper",
+"I NEED THE PRICE PROTECTIONS PLEASE",
+"Price Protections"
+],
+[
+"noise",
+"um I need the price protections please thanks",
+"Price Protections"
+],
+[
+"clean",
+"give me price protections for this record",
+"Price Protections"
+],
+[
+"typo",
+"give me pirce protections for this record",
+"Price Protections"
+],
+[
+"upper",
+"GIVE ME PRICE PROTECTIONS FOR THIS RECORD",
+"Price Protections"
+],
+[
+"noise",
+"um give me price protections for this record thanks",
+"Price Protections"
+],
+[
+"clean",
+"what is the contract classification",
+"Contract Classification"
+],
+[
+"typo",
+"what is the contract classicication",
+"Contract Classification"
+],
+[
+"upper",
+"WHAT IS THE CONTRACT CLASSIFICATION",
+"Contract Classification"
+],
+[
+"noise",
+"um what is the contract classification thanks",
+"Contract Classification"
+],
+[
+"clean",
+"show me the contract classification",
+"Contract Classification"
+],
+[
+"typo",
+"show me the contract classificarion",
+"Contract Classification"
+],
+[
+"upper",
+"SHOW ME THE CONTRACT CLASSIFICATION",
+"Contract Classification"
+],
+[
+"noise",
+"um show me the contract classification thanks",
+"Contract Classification"
+],
+[
+"clean",
+"contract classification",
+"Contract Classification"
+],
+[
+"typo",
+"contract classifictaion",
+"Contract Classification"
+],
+[
+"upper",
+"CONTRACT CLASSIFICATION",
+"Contract Classification"
+],
+[
+"noise",
+"um contract classification thanks",
+"Contract Classification"
+],
+[
+"clean",
+"can you tell me the contract classification of this contract",
+"Contract Classification"
+],
+[
+"typo",
+"can you tell me the contravt classification of this contract",
+"Contract Classification"
+],
+[
+"upper",
+"CAN YOU TELL ME THE CONTRACT CLASSIFICATION OF THIS CONTRACT",
+"Contract Classification"
+],
+[
+"noise",
+"um can you tell me the contract classification of this contract thanks",
+"Contract Classification"
+],
+[
+"clean",
+"I need the contract classification please",
+"Contract Classification"
+],
+[
+"typo",
+"I need the cntract classification please",
+"Contract Classification"
+],
+[
+"upper",
+"I NEED THE CONTRACT CLASSIFICATION PLEASE",
+"Contract Classification"
+],
+[
+"noise",
+"um I need the contract classification please thanks",
+"Contract Classification"
+],
+[
+"clean",
+"give me contract classification for this record",
+"Contract Classification"
+],
+[
+"typo",
+"give me contraft classification for this record",
+"Contract Classification"
+],
+[
+"upper",
+"GIVE ME CONTRACT CLASSIFICATION FOR THIS RECORD",
+"Contract Classification"
+],
+[
+"noise",
+"um give me contract classification for this record thanks",
+"Contract Classification"
+],
+[
+"clean",
+"what is the budget confirmation",
+"Budget Confirmation"
+],
+[
+"typo",
+"what is the budget confirmtion",
+"Budget Confirmation"
+],
+[
+"upper",
+"WHAT IS THE BUDGET CONFIRMATION",
+"Budget Confirmation"
+],
+[
+"noise",
+"um what is the budget confirmation thanks",
+"Budget Confirmation"
+],
+[
+"clean",
+"show me the budget confirmation",
+"Budget Confirmation"
+],
+[
+"typo",
+"show me the buget confirmation",
+"Budget Confirmation"
+],
+[
+"upper",
+"SHOW ME THE BUDGET CONFIRMATION",
+"Budget Confirmation"
+],
+[
+"noise",
+"um show me the budget confirmation thanks",
+"Budget Confirmation"
+],
+[
+"clean",
+"budget confirmation",
+"Budget Confirmation"
+],
+[
+"typo",
+"budget clnfirmation",
+"Budget Confirmation"
+],
+[
+"upper",
+"BUDGET CONFIRMATION",
+"Budget Confirmation"
+],
+[
+"noise",
+"um budget confirmation thanks",
+"Budget Confirmation"
+],
+[
+"clean",
+"can you tell me the budget confirmation of this contract",
+"Budget Confirmation"
+],
+[
+"typo",
+"can you tell me the budget confimration of this contract",
+"Budget Confirmation"
+],
+[
+"upper",
+"CAN YOU TELL ME THE BUDGET CONFIRMATION OF THIS CONTRACT",
+"Budget Confirmation"
+],
+[
+"noise",
+"um can you tell me the budget confirmation of this contract thanks",
+"Budget Confirmation"
+],
+[
+"clean",
+"I need the budget confirmation please",
+"Budget Confirmation"
+],
+[
+"typo",
+"I need the budget confirmaton please",
+"Budget Confirmation"
+],
+[
+"upper",
+"I NEED THE BUDGET CONFIRMATION PLEASE",
+"Budget Confirmation"
+],
+[
+"noise",
+"um I need the budget confirmation please thanks",
+"Budget Confirmation"
+],
+[
+"clean",
+"give me budget confirmation for this record",
+"Budget Confirmation"
+],
+[
+"typo",
+"give me budgt confirmation for this record",
+"Budget Confirmation"
+],
+[
+"upper",
+"GIVE ME BUDGET CONFIRMATION FOR THIS RECORD",
+"Budget Confirmation"
+],
+[
+"noise",
+"um give me budget confirmation for this record thanks",
+"Budget Confirmation"
+],
+[
+"clean",
+"what is the contract stakeholder",
+"Contract Stakeholder"
+],
+[
+"typo",
+"what is the contrct stakeholder",
+"Contract Stakeholder"
+],
+[
+"upper",
+"WHAT IS THE CONTRACT STAKEHOLDER",
+"Contract Stakeholder"
+],
+[
+"noise",
+"um what is the contract stakeholder thanks",
+"Contract Stakeholder"
+],
+[
+"clean",
+"show me the contract stakeholder",
+"Contract Stakeholder"
+],
+[
+"typo",
+"show me the conttact stakeholder",
+"Contract Stakeholder"
+],
+[
+"upper",
+"SHOW ME THE CONTRACT STAKEHOLDER",
+"Contract Stakeholder"
+],
+[
+"noise",
+"um show me the contract stakeholder thanks",
+"Contract Stakeholder"
+],
+[
+"clean",
+"contract stakeholder",
+"Contract Stakeholder"
+],
+[
+"typo",
+"contract staekholder",
+"Contract Stakeholder"
+],
+[
+"upper",
+"CONTRACT STAKEHOLDER",
+"Contract Stakeholder"
+],
+[
+"noise",
+"um contract stakeholder thanks",
+"Contract Stakeholder"
+],
+[
+"clean",
+"can you tell me the contract stakeholder of this contract",
+"Contract Stakeholder"
+],
+[
+"typo",
+"can you tell me the contarct stakeholder of this contract",
+"Contract Stakeholder"
+],
+[
+"upper",
+"CAN YOU TELL ME THE CONTRACT STAKEHOLDER OF THIS CONTRACT",
+"Contract Stakeholder"
+],
+[
+"noise",
+"um can you tell me the contract stakeholder of this contract thanks",
+"Contract Stakeholder"
+],
+[
+"clean",
+"I need the contract stakeholder please",
+"Contract Stakeholder"
+],
+[
+"typo",
+"I need the contract stakeolder please",
+"Contract Stakeholder"
+],
+[
+"upper",
+"I NEED THE CONTRACT STAKEHOLDER PLEASE",
+"Contract Stakeholder"
+],
+[
+"noise",
+"um I need the contract stakeholder please thanks",
+"Contract Stakeholder"
+],
+[
+"clean",
+"give me contract stakeholder for this record",
+"Contract Stakeholder"
+],
+[
+"typo",
+"give me contract stakeohlder for this record",
+"Contract Stakeholder"
+],
+[
+"upper",
+"GIVE ME CONTRACT STAKEHOLDER FOR THIS RECORD",
+"Contract Stakeholder"
+],
+[
+"noise",
+"um give me contract stakeholder for this record thanks",
+"Contract Stakeholder"
+],
+[
+"clean",
+"what is the payment mechanism reference",
+"Payment Mechanism Reference"
+],
+[
+"typo",
+"what is the payment mechanism refreence",
+"Payment Mechanism Reference"
+],
+[
+"upper",
+"WHAT IS THE PAYMENT MECHANISM REFERENCE",
+"Payment Mechanism Reference"
+],
+[
+"noise",
+"um what is the payment mechanism reference thanks",
+"Payment Mechanism Reference"
+],
+[
+"clean",
+"show me the payment mechanism reference",
+"Payment Mechanism Reference"
+],
+[
+"typo",
+"show me the payment mechanism refrence",
+"Payment Mechanism Reference"
+],
+[
+"upper",
+"SHOW ME THE PAYMENT MECHANISM REFERENCE",
+"Payment Mechanism Reference"
+],
+[
+"noise",
+"um show me the payment mechanism reference thanks",
+"Payment Mechanism Reference"
+],
+[
+"clean",
+"payment mechanism reference",
+"Payment Mechanism Reference"
+],
+[
+"typo",
+"payment mechansm reference",
+"Payment Mechanism Reference"
+],
+[
+"upper",
+"PAYMENT MECHANISM REFERENCE",
+"Payment Mechanism Reference"
+],
+[
+"noise",
+"um payment mechanism reference thanks",
+"Payment Mechanism Reference"
+],
+[
+"clean",
+"can you tell me the payment mechanism reference of this contract",
+"Payment Mechanism Reference"
+],
+[
+"typo",
+"can you tell me the payment mechanism refwrence of this contract",
+"Payment Mechanism Reference"
+],
+[
+"upper",
+"CAN YOU TELL ME THE PAYMENT MECHANISM REFERENCE OF THIS CONTRACT",
+"Payment Mechanism Reference"
+],
+[
+"noise",
+"um can you tell me the payment mechanism reference of this contract thanks",
+"Payment Mechanism Reference"
+],
+[
+"clean",
+"I need the payment mechanism reference please",
+"Payment Mechanism Reference"
+],
+[
+"typo",
+"I need the paymeht mechanism reference please",
+"Payment Mechanism Reference"
+],
+[
+"upper",
+"I NEED THE PAYMENT MECHANISM REFERENCE PLEASE",
+"Payment Mechanism Reference"
+],
+[
+"noise",
+"um I need the payment mechanism reference please thanks",
+"Payment Mechanism Reference"
+],
+[
+"clean",
+"give me payment mechanism reference for this record",
+"Payment Mechanism Reference"
+],
+[
+"typo",
+"give me payment mechanim reference for this record",
+"Payment Mechanism Reference"
+],
+[
+"upper",
+"GIVE ME PAYMENT MECHANISM REFERENCE FOR THIS RECORD",
+"Payment Mechanism Reference"
+],
+[
+"noise",
+"um give me payment mechanism reference for this record thanks",
+"Payment Mechanism Reference"
+],
+[
+"clean",
+"what is the finance approver",
+"Finance Approver"
+],
+[
+"typo",
+"what is the finance approver",
+"Finance Approver"
+],
+[
+"upper",
+"WHAT IS THE FINANCE APPROVER",
+"Finance Approver"
+],
+[
+"noise",
+"um what is the finance approver thanks",
+"Finance Approver"
+],
+[
+"clean",
+"show me the finance approver",
+"Finance Approver"
+],
+[
+"typo",
+"show me the finance aprover",
+"Finance Approver"
+],
+[
+"upper",
+"SHOW ME THE FINANCE APPROVER",
+"Finance Approver"
+],
+[
+"noise",
+"um show me the finance approver thanks",
+"Finance Approver"
+],
+[
+"clean",
+"finance approver",
+"Finance Approver"
+],
+[
+"typo",
+"finance alprover",
+"Finance Approver"
+],
+[
+"upper",
+"FINANCE APPROVER",
+"Finance Approver"
+],
+[
+"noise",
+"um finance approver thanks",
+"Finance Approver"
+],
+[
+"clean",
+"can you tell me the finance approver of this contract",
+"Finance Approver"
+],
+[
+"typo",
+"can you tell me the finance appeover of this contract",
+"Finance Approver"
+],
+[
+"upper",
+"CAN YOU TELL ME THE FINANCE APPROVER OF THIS CONTRACT",
+"Finance Approver"
+],
+[
+"noise",
+"um can you tell me the finance approver of this contract thanks",
+"Finance Approver"
+],
+[
+"clean",
+"I need the finance approver please",
+"Finance Approver"
+],
+[
+"typo",
+"I need the finahce approver please",
+"Finance Approver"
+],
+[
+"upper",
+"I NEED THE FINANCE APPROVER PLEASE",
+"Finance Approver"
+],
+[
+"noise",
+"um I need the finance approver please thanks",
+"Finance Approver"
+],
+[
+"clean",
+"give me finance approver for this record",
+"Finance Approver"
+],
+[
+"typo",
+"give me fnance approver for this record",
+"Finance Approver"
+],
+[
+"upper",
+"GIVE ME FINANCE APPROVER FOR THIS RECORD",
+"Finance Approver"
+],
+[
+"noise",
+"um give me finance approver for this record thanks",
+"Finance Approver"
+],
+[
+"clean",
+"what is the contract term type",
+"Contract Term Type"
+],
+[
+"typo",
+"what is the contdact term type",
+"Contract Term Type"
+],
+[
+"upper",
+"WHAT IS THE CONTRACT TERM TYPE",
+"Contract Term Type"
+],
+[
+"noise",
+"um what is the contract term type thanks",
+"Contract Term Type"
+],
+[
+"clean",
+"show me the contract term type",
+"Contract Term Type"
+],
+[
+"typo",
+"show me the conract term type",
+"Contract Term Type"
+],
+[
+"upper",
+"SHOW ME THE CONTRACT TERM TYPE",
+"Contract Term Type"
+],
+[
+"noise",
+"um show me the contract term type thanks",
+"Contract Term Type"
+],
+[
+"clean",
+"contract term type",
+"Contract Term Type"
+],
+[
+"typo",
+"cnotract term type",
+"Contract Term Type"
+],
+[
+"upper",
+"CONTRACT TERM TYPE",
+"Contract Term Type"
+],
+[
+"noise",
+"um contract term type thanks",
+"Contract Term Type"
+],
+[
+"clean",
+"can you tell me the contract term type of this contract",
+"Contract Term Type"
+],
+[
+"typo",
+"can you tell me the cotract term type of this contract",
+"Contract Term Type"
+],
+[
+"upper",
+"CAN YOU TELL ME THE CONTRACT TERM TYPE OF THIS CONTRACT",
+"Contract Term Type"
+],
+[
+"noise",
+"um can you tell me the contract term type of this contract thanks",
+"Contract Term Type"
+],
+[
+"clean",
+"I need the contract term type please",
+"Contract Term Type"
+],
+[
+"typo",
+"I need the contact term type please",
+"Contract Term Type"
+],
+[
+"upper",
+"I NEED THE CONTRACT TERM TYPE PLEASE",
+"Contract Term Type"
+],
+[
+"noise",
+"um I need the contract term type please thanks",
+"Contract Term Type"
+],
+[
+"clean",
+"give me contract term type for this record",
+"Contract Term Type"
+],
+[
+"typo",
+"give me contrat term type for this record",
+"Contract Term Type"
+],
+[
+"upper",
+"GIVE ME CONTRACT TERM TYPE FOR THIS RECORD",
+"Contract Term Type"
+],
+[
+"noise",
+"um give me contract term type for this record thanks",
+"Contract Term Type"
+],
+[
+"clean",
+"what is the effective date",
+"Effective Date"
+],
+[
+"typo",
+"what is the effctive date",
+"Effective Date"
+],
+[
+"upper",
+"WHAT IS THE EFFECTIVE DATE",
+"Effective Date"
+],
+[
+"noise",
+"um what is the effective date thanks",
+"Effective Date"
+],
+[
+"clean",
+"show me the effective date",
+"Effective Date"
+],
+[
+"typo",
+"show me the effctive date",
+"Effective Date"
+],
+[
+"upper",
+"SHOW ME THE EFFECTIVE DATE",
+"Effective Date"
+],
+[
+"noise",
+"um show me the effective date thanks",
+"Effective Date"
+],
+[
+"clean",
+"effective date",
+"Effective Date"
+],
+[
+"typo",
+"efefctive date",
+"Effective Date"
+],
+[
+"upper",
+"EFFECTIVE DATE",
+"Effective Date"
+],
+[
+"noise",
+"um effective date thanks",
+"Effective Date"
+],
+[
+"clean",
+"can you tell me the effective date of this contract",
+"Effective Date"
+],
+[
+"typo",
+"can you tell me the effecitve date of this contract",
+"Effective Date"
+],
+[
+"upper",
+"CAN YOU TELL ME THE EFFECTIVE DATE OF THIS CONTRACT",
+"Effective Date"
+],
+[
+"noise",
+"um can you tell me the effective date of this contract thanks",
+"Effective Date"
+],
+[
+"clean",
+"I need the effective date please",
+"Effective Date"
+],
+[
+"typo",
+"I need the effcetive date please",
+"Effective Date"
+],
+[
+"upper",
+"I NEED THE EFFECTIVE DATE PLEASE",
+"Effective Date"
+],
+[
+"noise",
+"um I need the effective date please thanks",
+"Effective Date"
+],
+[
+"clean",
+"give me effective date for this record",
+"Effective Date"
+],
+[
+"typo",
+"give me effectvie date for this record",
+"Effective Date"
+],
+[
+"upper",
+"GIVE ME EFFECTIVE DATE FOR THIS RECORD",
+"Effective Date"
+],
+[
+"noise",
+"um give me effective date for this record thanks",
+"Effective Date"
+],
+[
+"clean",
+"what is the expiration date",
+"Expiration Date"
+],
+[
+"typo",
+"what is the expidation date",
+"Expiration Date"
+],
+[
+"upper",
+"WHAT IS THE EXPIRATION DATE",
+"Expiration Date"
+],
+[
+"noise",
+"um what is the expiration date thanks",
+"Expiration Date"
+],
+[
+"clean",
+"show me the expiration date",
+"Expiration Date"
+],
+[
+"typo",
+"show me the edpiration date",
+"Expiration Date"
+],
+[
+"upper",
+"SHOW ME THE EXPIRATION DATE",
+"Expiration Date"
+],
+[
+"noise",
+"um show me the expiration date thanks",
+"Expiration Date"
+],
+[
+"clean",
+"expiration date",
+"Expiration Date"
+],
+[
+"typo",
+"expiratuon date",
+"Expiration Date"
+],
+[
+"upper",
+"EXPIRATION DATE",
+"Expiration Date"
+],
+[
+"noise",
+"um expiration date thanks",
+"Expiration Date"
+],
+[
+"clean",
+"can you tell me the expiration date of this contract",
+"Expiration Date"
+],
+[
+"typo",
+"can you tell me the expiation date of this contract",
+"Expiration Date"
+],
+[
+"upper",
+"CAN YOU TELL ME THE EXPIRATION DATE OF THIS CONTRACT",
+"Expiration Date"
+],
+[
+"noise",
+"um can you tell me the expiration date of this contract thanks",
+"Expiration Date"
+],
+[
+"clean",
+"I need the expiration date please",
+"Expiration Date"
+],
+[
+"typo",
+"I need the exoiration date please",
+"Expiration Date"
+],
+[
+"upper",
+"I NEED THE EXPIRATION DATE PLEASE",
+"Expiration Date"
+],
+[
+"noise",
+"um I need the expiration date please thanks",
+"Expiration Date"
+],
+[
+"clean",
+"give me expiration date for this record",
+"Expiration Date"
+],
+[
+"typo",
+"give me expiraiton date for this record",
+"Expiration Date"
+],
+[
+"upper",
+"GIVE ME EXPIRATION DATE FOR THIS RECORD",
+"Expiration Date"
+],
+[
+"noise",
+"um give me expiration date for this record thanks",
+"Expiration Date"
+],
+[
+"clean",
+"what is the email notification",
+"Email Notification"
+],
+[
+"typo",
+"what is the email notififation",
+"Email Notification"
+],
+[
+"upper",
+"WHAT IS THE EMAIL NOTIFICATION",
+"Email Notification"
+],
+[
+"noise",
+"um what is the email notification thanks",
+"Email Notification"
+],
+[
+"clean",
+"show me the email notification",
+"Email Notification"
+],
+[
+"typo",
+"show me the email notificaion",
+"Email Notification"
+],
+[
+"upper",
+"SHOW ME THE EMAIL NOTIFICATION",
+"Email Notification"
+],
+[
+"noise",
+"um show me the email notification thanks",
+"Email Notification"
+],
+[
+"clean",
+"email notification",
+"Email Notification"
+],
+[
+"typo",
+"ejail notification",
+"Email Notification"
+],
+[
+"upper",
+"EMAIL NOTIFICATION",
+"Email Notification"
+],
+[
+"noise",
+"um email notification thanks",
+"Email Notification"
+],
+[
+"clean",
+"can you tell me the email notification of this contract",
+"Email Notification"
+],
+[
+"typo",
+"can you tell me the emial notification of this contract",
+"Email Notification"
+],
+[
+"upper",
+"CAN YOU TELL ME THE EMAIL NOTIFICATION OF THIS CONTRACT",
+"Email Notification"
+],
+[
+"noise",
+"um can you tell me the email notification of this contract thanks",
+"Email Notification"
+],
+[
+"clean",
+"I need the email notification please",
+"Email Notification"
+],
+[
+"typo",
+"I need the email notificwtion please",
+"Email Notification"
+],
+[
+"upper",
+"I NEED THE EMAIL NOTIFICATION PLEASE",
+"Email Notification"
+],
+[
+"noise",
+"um I need the email notification please thanks",
+"Email Notification"
+],
+[
+"clean",
+"give me email notification for this record",
+"Email Notification"
+],
+[
+"typo",
+"give me emal notification for this record",
+"Email Notification"
+],
+[
+"upper",
+"GIVE ME EMAIL NOTIFICATION FOR THIS RECORD",
+"Email Notification"
+],
+[
+"noise",
+"um give me email notification for this record thanks",
+"Email Notification"
+],
+[
+"clean",
+"what is the notice period",
+"Notice Period(in days)"
+],
+[
+"typo",
+"what is the notice perod",
+"Notice Period(in days)"
+],
+[
+"upper",
+"WHAT IS THE NOTICE PERIOD",
+"Notice Period(in days)"
+],
+[
+"noise",
+"um what is the notice period thanks",
+"Notice Period(in days)"
+],
+[
+"clean",
+"show me the notice period",
+"Notice Period(in days)"
+],
+[
+"typo",
+"show me the notie period",
+"Notice Period(in days)"
+],
+[
+"upper",
+"SHOW ME THE NOTICE PERIOD",
+"Notice Period(in days)"
+],
+[
+"noise",
+"um show me the notice period thanks",
+"Notice Period(in days)"
+],
+[
+"clean",
+"notice period",
+"Notice Period(in days)"
+],
+[
+"typo",
+"notice preiod",
+"Notice Period(in days)"
+],
+[
+"upper",
+"NOTICE PERIOD",
+"Notice Period(in days)"
+],
+[
+"noise",
+"um notice period thanks",
+"Notice Period(in days)"
+],
+[
+"clean",
+"can you tell me the notice period of this contract",
+"Notice Period(in days)"
+],
+[
+"typo",
+"can you tell me the notice priod of this contract",
+"Notice Period(in days)"
+],
+[
+"upper",
+"CAN YOU TELL ME THE NOTICE PERIOD OF THIS CONTRACT",
+"Notice Period(in days)"
+],
+[
+"noise",
+"um can you tell me the notice period of this contract thanks",
+"Notice Period(in days)"
+],
+[
+"clean",
+"I need the notice period please",
+"Notice Period(in days)"
+],
+[
+"typo",
+"I need the notie period please",
+"Notice Period(in days)"
+],
+[
+"upper",
+"I NEED THE NOTICE PERIOD PLEASE",
+"Notice Period(in days)"
+],
+[
+"noise",
+"um I need the notice period please thanks",
+"Notice Period(in days)"
+],
+[
+"clean",
+"give me notice period for this record",
+"Notice Period(in days)"
+],
+[
+"typo",
+"give me notice perido for this record",
+"Notice Period(in days)"
+],
+[
+"upper",
+"GIVE ME NOTICE PERIOD FOR THIS RECORD",
+"Notice Period(in days)"
+],
+[
+"noise",
+"um give me notice period for this record thanks",
+"Notice Period(in days)"
+]
+]
