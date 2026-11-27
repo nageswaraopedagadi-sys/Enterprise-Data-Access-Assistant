@@ -39,6 +39,8 @@ from backend.core import access_policy
 from backend.core import voice_stt
 from backend.clients.example_erp import scim_client
 from backend.clients.example_erp import cw_client
+if config.DEMO_MODE:  # fake contract data, no ERP required (see docs/CONNECTOR_GUIDE.md)
+    from backend.clients.example_erp import mock_connector as cw_client  # noqa: F811
 from backend.clients.example_erp import sp_client
 from backend.clients.example_erp import sr_client
 from backend.clients.example_erp import req_client

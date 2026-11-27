@@ -94,6 +94,8 @@ PO_NETWORK_ID = os.environ.get("EDAA_PO_NETWORK_ID", "")
 
 ERP_REALM = os.environ.get("EDAA_REALM", "")
 ERP_USER = os.environ.get("EDAA_USER", "")
+# Demo mode: serve fake contract data from the mock connector (no ERP needed).
+DEMO_MODE = os.environ.get("EDAA_DEMO_MODE", "").strip().lower() in ("1", "true", "yes")
 # Authentication adapter name expected by your ERP (system-specific; leave empty if not required)
 ERP_AUTH_ADAPTER = os.environ.get("EDAA_AUTH_ADAPTER", "")
 

@@ -18,8 +18,8 @@ Search functions return `matches`, `total_scanned`, `total_available`, `partial`
 limit stopped the scan), `partial_reason` and optional `suggestions` (close spellings for a disambiguation prompt).
 
 ## Steps
-1. Copy `backend/clients/example_erp/mock_connector.py` as a starting point; it runs on fake data
-   (`python3 backend/clients/example_erp/mock_connector.py`).
+1. Copy `backend/clients/example_erp/mock_connector.py` as a starting point. It runs on fake data and is
+   what `EDAA_DEMO_MODE=1` uses for contract lookups.
 2. Replace the fake data with real calls. Reuse `backend/core/api_client.py` (authenticated requests,
    friendly status messages) and `backend/core/auth.py` (two-legged OAuth profile).
 3. Put endpoint URLs and credentials in `.env` (names in `.env.example`, read in `backend/config.py`);

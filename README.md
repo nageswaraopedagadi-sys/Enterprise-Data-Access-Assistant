@@ -39,6 +39,16 @@ Key ideas:
 4. **LLM extension point (not implemented).** The architecture leaves room for an optional LLM
    adapter for open-ended phrasing. No LLM is integrated in this code.
 
+## Try it in 30 seconds (demo mode, fake data, no ERP needed)
+
+```bash
+python3 -m venv venv && source venv/bin/activate
+pip install -r requirements.txt
+EDAA_DEMO_MODE=1 uvicorn backend.main:app --port 8000
+```
+
+Open http://localhost:8000 and ask, for example: `CW10001`, `what is the status of CW10002`, `who is the owner of CW10003`, `CWs created by Jane Doe in June 2026`, `contracts about logistics`. Only contract lookups are mocked; the other modules need a real connector.
+
 ## Running it
 
 ```bash
