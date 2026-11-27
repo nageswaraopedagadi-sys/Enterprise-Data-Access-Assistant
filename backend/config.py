@@ -111,7 +111,7 @@ SESSION_SECRET = os.environ.get("EDAA_SESSION_SECRET", "dev-only-change-me")
 # in, but the ERP's SCIM token endpoint is returning 401 for everything --
 # plain Terminal too), so login is blocked on ERP's side. Reverted back
 # to this static stub so the app keeps working in the meantime. The SCIM
-# client (backend/clients/client_a/scim_client.py) and its config below
+# client (backend/clients/example_erp/scim_client.py) and its config below
 # are left in place, unused, ready to wire back in once the token 401 is
 # resolved -- see main.py's git-free backup notes for what to restore.
 #

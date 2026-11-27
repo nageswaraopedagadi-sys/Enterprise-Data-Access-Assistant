@@ -23,7 +23,7 @@ backend/
   config.py          environment-based configuration (EDAA_* variables)
   core/              auth (local / SSO), access policy, session storage,
                      deterministic natural-language matching engine (matcher.py)
-  clients/client_a/  connector layer: one module per backend capability
+  clients/example_erp/  connector layer: one module per backend capability
 voice/               optional voice-interface layer (separate from the web app)
 ```
 
@@ -54,7 +54,7 @@ Then open http://localhost:8000. Never commit your `.env` file.
 ## Making it work with your system
 
 - Set the endpoint URLs and credentials for your system (see `backend/config.py` and `.env.example`).
-- Adapt `backend/clients/client_a/*` to your API's request and response shapes.
+- Adapt `backend/clients/example_erp/*` to your API's request and response shapes; start from `mock_connector.py` and see [`docs/CONNECTOR_GUIDE.md`](docs/CONNECTOR_GUIDE.md).
 - Replace the example field lists in `backend/main.py` with your own record fields.
 - Replace the example group names in `backend/core/access_policy.py` and decide whether to enable
   enforcement.
@@ -70,6 +70,7 @@ Then open http://localhost:8000. Never commit your `.env` file.
 ## Documentation and research
 
 - [`docs/ALGORITHMS.md`](docs/ALGORITHMS.md) - the matching, job-execution and waiting-strategy algorithms.
+- [`docs/CONNECTOR_GUIDE.md`](docs/CONNECTOR_GUIDE.md) - how to support another ERP.
 - [`docs/`](docs/) - functional specification, process flow, solution design and roadmap.
 - [`research/`](research/) - simulation and evaluation scripts and query sets behind the accompanying paper.
 

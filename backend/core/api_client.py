@@ -61,7 +61,7 @@ def authenticated_get(url: str, params: dict, auth_profile, timeout: int = 30) -
         except requests.RequestException as e:
             return {"status": "error", "message": f"Network error on retry: {e}"}
 
-    # of back-to-back requests across modules (client_a:proc_report hit a
+    # of back-to-back requests across modules (example_erp:proc_report hit a
     # 429 twice in a row while testing Purchase Orders + Requisitions
     # together) -- the previous single 3s retry-once meant the caller saw
     # a hard failure whenever the ERP's rate limit window outlasted 3

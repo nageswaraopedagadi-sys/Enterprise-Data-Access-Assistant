@@ -1,5 +1,5 @@
 """
-backend/clients/client_a/cw_client.py
+backend/clients/example_erp/cw_client.py
 ----------------------------------------
 Contract API client -- the first module wired up in this
 independent web application.
@@ -200,7 +200,7 @@ def get_cw_profile() -> TwoLeggedOAuthProfile:
     global _cw_profile
     if _cw_profile is None:
         _cw_profile = TwoLeggedOAuthProfile(
-            name="client_a:cw",
+            name="example_erp:cw",
             token_url=config.CW_TOKEN_URL,
             token_api_key=config.CW_TOKEN_API_KEY,
             client_id=config.CW_CLIENT_ID,

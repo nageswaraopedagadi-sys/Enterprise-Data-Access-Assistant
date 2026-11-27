@@ -1,8 +1,8 @@
 """
-backend/clients/client_a/sp_client.py
+backend/clients/example_erp/sp_client.py
 -----------------------------------------
 Sourcing Project API client. Replicates the desktop app's confirmed, real
-working logic exactly (verified against clients/client_a/handlers.py in
+working logic exactly (verified against clients/example_erp/handlers.py in
 that separate project) -- not re-derived from scratch, since it's already
 proven:
 
@@ -45,7 +45,7 @@ def get_sp_profile() -> TwoLeggedOAuthProfile:
     global _sp_profile
     if _sp_profile is None:
         _sp_profile = TwoLeggedOAuthProfile(
-            name="client_a:spm",
+            name="example_erp:spm",
             token_url=config.SPM_TOKEN_URL,
             token_api_key=config.SPM_TOKEN_API_KEY,
             client_id=config.SPM_CLIENT_ID,

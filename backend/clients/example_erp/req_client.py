@@ -1,8 +1,8 @@
 """
-backend/clients/client_a/req_client.py
+backend/clients/example_erp/req_client.py
 ------------------------------------------
 Requisitions client. Replicates the desktop app's confirmed, real working
-logic exactly (verified against clients/client_a/handlers.py) -- this one
+logic exactly (verified against clients/example_erp/handlers.py) -- this one
 turned out to be the most structurally different of the four modules:
 
   - Uses a separate realm (PROC_REPORT_REALM) from CW/SP/SR -- confirmed
@@ -33,19 +33,19 @@ from backend.core.api_client import authenticated_get, authenticated_post, frien
 logger = logging.getLogger("edaa")
 
 PROC_REPORT_VIEWS_URL = "https://erp.example.com/api/reporting-details/v2/prod/views/{view_template_name}"
-REQUISITION_VIEW_TEMPLATE = "Requisition_SAP_createdRange"
+REQUISITION_VIEW_TEMPLATE = "Requisition_createdRange"
 
 # that returned a genuine jobID (createdDate matched the actual real
 # timestamp, not a canned doc example): the async Job Submission API needs
-# the "_v2" variant of the template specifically -- Requisition_SAP_createdRange
+# the "_v2" variant of the template specifically -- Requisition_createdRange
 # (no suffix, same template the synchronous path uses successfully) returned
 # "invalidBodyFormat" every time it was tried against this same job endpoint,
-# while Requisition_SAP_createdRange_v2 with the exact same createdDateFrom/
+# while Requisition_createdRange_v2 with the exact same createdDateFrom/
 # createdDateTo filter keys worked immediately. Kept as a SEPARATE constant
 # from REQUISITION_VIEW_TEMPLATE (used by the sync path) rather than
 # overwriting it, since the non-"_v2" name is proven working for sync and
 # there's no evidence sync needs to change.
-REQUISITION_VIEW_TEMPLATE_ASYNC = "Requisition_SAP_createdRange_v2"
+REQUISITION_VIEW_TEMPLATE_ASYNC = "Requisition_createdRange_v2"
 
 # Async Job Submission endpoint (POST /jobs) -- confirmed working base URL.
 PROC_REPORT_JOB_SUBMIT_URL = config.PROC_REPORT_JOB_BASE_URL + "/jobs"
@@ -128,7 +128,7 @@ def get_req_profile() -> TwoLeggedOAuthProfile:
     global _req_profile
     if _req_profile is None:
         _req_profile = TwoLeggedOAuthProfile(
-            name="client_a:proc_report",
+            name="example_erp:proc_report",
             token_url=config.PROC_REPORT_TOKEN_URL,
             token_api_key=config.PROC_REPORT_TOKEN_API_KEY,
             client_id=config.PROC_REPORT_CLIENT_ID,
@@ -142,7 +142,7 @@ def get_approval_profile() -> TwoLeggedOAuthProfile:
     global _approval_profile
     if _approval_profile is None:
         _approval_profile = TwoLeggedOAuthProfile(
-            name="client_a:doc_approval",
+            name="example_erp:doc_approval",
             token_url=config.DOC_APPROVAL_TOKEN_URL,
             token_api_key=config.DOC_APPROVAL_TOKEN_API_KEY,
             client_id=config.DOC_APPROVAL_CLIENT_ID,

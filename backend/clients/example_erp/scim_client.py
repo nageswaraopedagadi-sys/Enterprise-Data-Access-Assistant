@@ -1,5 +1,5 @@
 """
-backend/clients/client_a/scim_client.py
+backend/clients/example_erp/scim_client.py
 ------------------------------------------
 SCIM API for User and Group Master Data --  2026-07-28 via
 the  working requests (Access Token, Users, and Groups, both
@@ -75,7 +75,7 @@ def get_scim_profile(anid: str) -> TwoLeggedOAuthProfile:
     cache rather than sharing one profile object across both."""
     if anid not in _scim_profiles:
         _scim_profiles[anid] = TwoLeggedOAuthProfile(
-            name=f"client_a:scim:{anid}",
+            name=f"example_erp:scim:{anid}",
             token_url=config.SCIM_TOKEN_URL,
             token_api_key=config.SCIM_TOKEN_API_KEY,  # deliberately blank -- see module docstring
             client_id=config.SCIM_CLIENT_ID,
@@ -153,35 +153,35 @@ def login_lookup(user_id: str) -> dict:
         result = authenticated_get(url, {}, profile)
         if result["status"] != "ok":
             last_error = result.get("message", "Something went wrong.")
-            logger.warning(f"[client_a:scim:{anid}] Lookup for user {user_id} failed: {last_error}")
+            logger.warning(f"[example_erp:scim:{anid}] Lookup for user {user_id} failed: {last_error}")
             continue
 
         resp = result["response"]
         if resp.status_code == 404:
-            logger.info(f"[client_a:scim:{label}/{anid}] User {user_id} not found on this anId, trying next if any.")
+            logger.info(f"[example_erp:scim:{label}/{anid}] User {user_id} not found on this anId, trying next if any.")
             continue
         if resp.status_code != 200:
             last_error = friendly_status_message(resp.status_code)
-            logger.warning(f"[client_a:scim:{label}/{anid}] Unexpected status {resp.status_code} for user {user_id}.")
+            logger.warning(f"[example_erp:scim:{label}/{anid}] Unexpected status {resp.status_code} for user {user_id}.")
             continue
 
         try:
             data = resp.json()
         except ValueError:
             last_error = "ERP returned a response that wasn't valid JSON."
-            logger.error(f"[client_a:scim:{label}/{anid}] Non-JSON response for user {user_id}: {resp.text[:500]}")
+            logger.error(f"[example_erp:scim:{label}/{anid}] Non-JSON response for user {user_id}: {resp.text[:500]}")
             continue
 
-        logger.info(f"[client_a:scim:{label}/{anid}] Raw user record for {user_id} -- top-level keys: "
+        logger.info(f"[example_erp:scim:{label}/{anid}] Raw user record for {user_id} -- top-level keys: "
                     f"{sorted(data.keys()) if isinstance(data, dict) else type(data)}")
 
         if not isinstance(data, dict) or not data:
-            logger.info(f"[client_a:scim:{label}/{anid}] Empty/unexpected body for user {user_id}, trying next if any.")
+            logger.info(f"[example_erp:scim:{label}/{anid}] Empty/unexpected body for user {user_id}, trying next if any.")
             continue
 
         display_name = _extract_display_name(data, user_id)
         groups = _extract_group_names(data)
-        logger.info(f"[client_a:scim:{label}/{anid}] Resolved user {user_id} -> display_name={display_name!r}, "
+        logger.info(f"[example_erp:scim:{label}/{anid}] Resolved user {user_id} -> display_name={display_name!r}, "
                     f"groups={groups}")
         return {
             "status": "ok", "user_id": user_id, "display_name": display_name,
@@ -214,6 +214,6 @@ def get_group(group_name: str, anid_label: str = "upstream") -> dict:
         data = resp.json()
     except ValueError:
         return {"status": "error", "message": "ERP returned a response that wasn't valid JSON."}
-    logger.info(f"[client_a:scim:{anid}] Raw group record for {group_name!r} -- top-level keys: "
+    logger.info(f"[example_erp:scim:{anid}] Raw group record for {group_name!r} -- top-level keys: "
                 f"{sorted(data.keys()) if isinstance(data, dict) else type(data)}")
     return {"status": "ok", "data": data}

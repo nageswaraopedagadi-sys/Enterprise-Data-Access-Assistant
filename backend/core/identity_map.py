@@ -9,7 +9,7 @@ Why this exists as its own small file rather than folding into sso_auth.py
 or scim_client.py: SSO tells us WHO the person is (a verified email), but
 that's a different system's identity than the ERP's own User ID -- there's
 no confirmed automatic way to derive one from the other yet. the ERP's own
-SCIM API (backend/clients/client_a/scim_client.py) only confirmed a
+SCIM API (backend/clients/example_erp/scim_client.py) only confirmed a
 lookup BY User ID (GET .../scim/Users/{id}), not a search by email --
 using an unconfirmed $filter=email eq '...' query against it would be
 building blind, against this project's own established discipline of

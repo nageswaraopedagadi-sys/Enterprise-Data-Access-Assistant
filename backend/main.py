@@ -37,12 +37,12 @@ from backend.core import local_auth
 from backend.core import identity_map
 from backend.core import access_policy
 from backend.core import voice_stt
-from backend.clients.client_a import scim_client
-from backend.clients.client_a import cw_client
-from backend.clients.client_a import sp_client
-from backend.clients.client_a import sr_client
-from backend.clients.client_a import req_client
-from backend.clients.client_a import po_client
+from backend.clients.example_erp import scim_client
+from backend.clients.example_erp import cw_client
+from backend.clients.example_erp import sp_client
+from backend.clients.example_erp import sr_client
+from backend.clients.example_erp import req_client
+from backend.clients.example_erp import po_client
 from starlette.concurrency import run_in_threadpool
 
 # Voice is an optional add-on: if the voice/ package is missing, the rest of
@@ -2552,7 +2552,7 @@ def handle_message(session: dict, conv: dict, text: str) -> dict:
                 if teams_result.get("status") == "ok":
                     raw_teams = teams_result["teams"]
                     team_rows = build_team_rows(raw_teams)
-                # CONFIRMED 2026-08-14: same SPM API, same client_a:spm
+                # CONFIRMED 2026-08-14: same SPM API, same example_erp:spm
                 # credentials, and same "pass the CW's own ID as project_id"
                 # convention already proven out for tasks/teams above --
                 # tried the same way here rather than assuming it works

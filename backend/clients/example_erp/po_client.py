@@ -1,5 +1,5 @@
 """
-backend/clients/client_a/po_client.py
+backend/clients/example_erp/po_client.py
 ------------------------------------------
 Purchase Orders --  API as of 2026-07-27, via the 
 working requests:
@@ -67,7 +67,7 @@ def get_po_profile() -> TwoLeggedOAuthProfile:
     global _po_profile
     if _po_profile is None:
         _po_profile = TwoLeggedOAuthProfile(
-            name="client_a:po",
+            name="example_erp:po",
             token_url=config.PO_TOKEN_URL,
             token_api_key=config.PO_TOKEN_API_KEY,
             client_id=config.PO_CLIENT_ID,

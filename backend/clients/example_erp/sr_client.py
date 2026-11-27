@@ -1,8 +1,8 @@
 """
-backend/clients/client_a/sr_client.py
+backend/clients/example_erp/sr_client.py
 -----------------------------------------
 Sourcing Request client. Replicates the desktop app's confirmed, real
-working logic exactly (verified against clients/client_a/handlers.py) --
+working logic exactly (verified against clients/example_erp/handlers.py) --
 this view genuinely has no single-record endpoint, unlike CW and SP. Every
 lookup, including a single-ID one, means scanning by TimeUpdated (the only
 server-side range filter this view supports) and matching client-side.
@@ -45,7 +45,7 @@ def get_sr_profile() -> TwoLeggedOAuthProfile:
     global _sr_profile
     if _sr_profile is None:
         _sr_profile = TwoLeggedOAuthProfile(
-            name="client_a:sourcing_request",
+            name="example_erp:sourcing_request",
             token_url=config.SR_TOKEN_URL,
             token_api_key=config.SR_TOKEN_API_KEY,
             client_id=config.SR_CLIENT_ID,
@@ -59,7 +59,7 @@ def get_sr_approval_profile() -> TwoLeggedOAuthProfile:
     global _sr_approval_profile
     if _sr_approval_profile is None:
         _sr_approval_profile = TwoLeggedOAuthProfile(
-            name="client_a:sourcing_request_approval",
+            name="example_erp:sourcing_request_approval",
             token_url=config.SR_APPROVAL_TOKEN_URL,
             token_api_key=config.SR_APPROVAL_TOKEN_API_KEY,
             client_id=config.SR_APPROVAL_CLIENT_ID,

@@ -7,7 +7,7 @@ Most ERP/enterprise APIs authenticate a *credential set*, not an end user: every
 request made with that credential sees the same data. If per-user restrictions are
 wanted, the application itself has to check and enforce them, using whatever
 per-user information the backend exposes (here: SCIM group membership, resolved by
-backend/clients/client_a/scim_client.py).
+backend/clients/example_erp/scim_client.py).
 
 MODULE_GROUPS below maps each module to the group names allowed to use it. The
 entries are EXAMPLES ONLY -- replace them with your own groups. Matching is
